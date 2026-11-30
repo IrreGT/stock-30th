@@ -2048,102 +2048,6 @@
    "title": "Pokémon TCG – First Partner 30th Anniversary – Vol. 2 – Simplified Chinese",
    "url": "https://templarsarena.com/products/pokemon-tcg-first-partner-30th-anniversary-display-vol-2-simplified-chinese"
   },
-  "https://totobayshop.com/products/30th-celebration-ditto-premium-collection": {
-   "available": true,
-   "domain": "totobayshop.com",
-   "price": "83.00",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Ditto Premium Collection",
-   "url": "https://totobayshop.com/products/30th-celebration-ditto-premium-collection"
-  },
-  "https://totobayshop.com/products/30th-celebration-elite-trainer-box": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "99.00",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Elite Trainer Box",
-   "url": "https://totobayshop.com/products/30th-celebration-elite-trainer-box"
-  },
-  "https://totobayshop.com/products/30th-celebration-greninja-ex-box": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "53.30",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Greninja ex Box",
-   "url": "https://totobayshop.com/products/30th-celebration-greninja-ex-box"
-  },
-  "https://totobayshop.com/products/30th-celebration-mew-figure-collection": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "78.40",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Mew Figure Collection",
-   "url": "https://totobayshop.com/products/30th-celebration-mew-figure-collection"
-  },
-  "https://totobayshop.com/products/30th-celebration-mewtwo-figure-collection": {
-   "available": true,
-   "domain": "totobayshop.com",
-   "price": "78.40",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Mewtwo Figure Collection",
-   "url": "https://totobayshop.com/products/30th-celebration-mewtwo-figure-collection"
-  },
-  "https://totobayshop.com/products/30th-celebration-mini-tin-copy": {
-   "available": true,
-   "domain": "totobayshop.com",
-   "price": "24.30",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Mini Tin (Day)",
-   "url": "https://totobayshop.com/products/30th-celebration-mini-tin-copy"
-  },
-  "https://totobayshop.com/products/30th-celebration-mini-tin-copy-1": {
-   "available": true,
-   "domain": "totobayshop.com",
-   "price": "24.30",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Mini Tin (Night)",
-   "url": "https://totobayshop.com/products/30th-celebration-mini-tin-copy-1"
-  },
-  "https://totobayshop.com/products/30th-celebration-poster-collection": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "39.00",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Poster Collection",
-   "url": "https://totobayshop.com/products/30th-celebration-poster-collection"
-  },
-  "https://totobayshop.com/products/30th-celebration-tech-sticker-eggxecutor": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "35.99",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Tech Sticker Exeggutor",
-   "url": "https://totobayshop.com/products/30th-celebration-tech-sticker-eggxecutor"
-  },
-  "https://totobayshop.com/products/ascended-heroes-booster-bundle": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "74.99",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Booster Bundle",
-   "url": "https://totobayshop.com/products/ascended-heroes-booster-bundle"
-  },
-  "https://totobayshop.com/products/ascended-heroes-deluxe-pin-collection-copy": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "53.30",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Sylveon ex Box",
-   "url": "https://totobayshop.com/products/ascended-heroes-deluxe-pin-collection-copy"
-  },
-  "https://totobayshop.com/products/tech-sticker-30th-celebration": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "35.99",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Tech Sticker Lucario",
-   "url": "https://totobayshop.com/products/tech-sticker-30th-celebration"
-  },
   "https://triplacegames.com/pkm-30th-celebration-ditto-premium-collection-en": {
    "available": null,
    "domain": "triplacegames.com",
@@ -2329,7 +2233,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-mini-tin-aleatorio/"
   }
  },
- "last_run": "2026-11-30 00:28 UTC",
+ "last_run": "2026-11-30 08:55 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
