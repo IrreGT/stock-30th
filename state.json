@@ -8,6 +8,14 @@
    "title": "Pokemon 30th Celebration Battle Deck - Espeon ex, English Edition",
    "url": "https://ajogar.com/products/pkm-30-battleespeon"
   },
+  "https://ajogar.com/products/pkm-30-battleumbreon": {
+   "available": false,
+   "domain": "ajogar.com",
+   "price": "34.99",
+   "store": "AJogar",
+   "title": "Pokemon 30th Celebration Battle Deck - Umbreon ex, English Edition",
+   "url": "https://ajogar.com/products/pkm-30-battleumbreon"
+  },
   "https://ajogar.com/products/pkm-30-bundle": {
    "available": false,
    "domain": "ajogar.com",
@@ -64,6 +72,14 @@
    "title": "Pokemon 30th Celebration Figure Collection - Mew, English Edition",
    "url": "https://ajogar.com/products/pkm-30-figuremew"
   },
+  "https://ajogar.com/products/pkm-30-figuremewtwo": {
+   "available": true,
+   "domain": "ajogar.com",
+   "price": "89.99",
+   "store": "AJogar",
+   "title": "Pokemon 30th Celebration Figure Collection - Mewtwo, English Edition",
+   "url": "https://ajogar.com/products/pkm-30-figuremewtwo"
+  },
   "https://ajogar.com/products/pkm-30-mini5": {
    "available": false,
    "domain": "ajogar.com",
@@ -71,14 +87,6 @@
    "store": "AJogar",
    "title": "Pokemon 30th Celebration Mini Tin - Day Pikachu & Vivillon, English Edition",
    "url": "https://ajogar.com/products/pkm-30-mini5"
-  },
-  "https://ajogar.com/products/pkm-30-poster": {
-   "available": false,
-   "domain": "ajogar.com",
-   "price": "39.99",
-   "store": "AJogar",
-   "title": "Pokemon 30th Celebration Poster Collection, English Edition",
-   "url": "https://ajogar.com/products/pkm-30-poster"
   },
   "https://ajogar.com/products/pkm-30-ultraday": {
    "available": false,
@@ -328,14 +336,6 @@
    "title": "30th Celebration Booster Bundle",
    "url": "https://biridama.pt/products/30-celebration-booster-bundle"
   },
-  "https://biridama.pt/products/30-celebration-day-mini-tin": {
-   "available": true,
-   "domain": "biridama.pt",
-   "price": "26.90",
-   "store": "Biridama",
-   "title": "30th Celebration: Day Mini Tin",
-   "url": "https://biridama.pt/products/30-celebration-day-mini-tin"
-  },
   "https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-1": {
    "available": true,
    "domain": "biridama.pt",
@@ -399,6 +399,14 @@
    "store": "Biridama",
    "title": "30th Celebration Poster Collection",
    "url": "https://biridama.pt/products/celebration-poster-collection"
+  },
+  "https://biridama.pt/products/celebration-sylveon-ex-tin": {
+   "available": true,
+   "domain": "biridama.pt",
+   "price": "50.00",
+   "store": "Biridama",
+   "title": "30th Celebration Sylveon ex Tin",
+   "url": "https://biridama.pt/products/celebration-sylveon-ex-tin"
   },
   "https://biridama.pt/products/etb-30th-celebration": {
    "available": false,
@@ -545,7 +553,7 @@
    "url": "https://diver.pt/pt/pkm-boosters/105984-pkm-30th-celebration-tech-sticker-collection.html"
   },
   "https://diver.pt/pt/pkm-special-editions/106266-pkm-30th-celebration-ultra-premium-collection-day-en.html": {
-   "available": false,
+   "available": true,
    "domain": "diver.pt",
    "price": "379,95 €",
    "store": "Diver",
@@ -553,7 +561,7 @@
    "url": "https://diver.pt/pt/pkm-special-editions/106266-pkm-30th-celebration-ultra-premium-collection-day-en.html"
   },
   "https://diver.pt/pt/pkm-special-editions/106268-pkm-30th-celebration-ultra-premium-collection-night-en.html": {
-   "available": false,
+   "available": true,
    "domain": "diver.pt",
    "price": "379,95 €",
    "store": "Diver",
@@ -720,14 +728,6 @@
    "title": "30th Celebration Mewtwo Figure Collection",
    "url": "https://gatorcards.pt/products/30th-celebration-mewtwo-figure-collection"
   },
-  "https://gatorcards.pt/products/30th-celebration-mini-tin": {
-   "available": false,
-   "domain": "gatorcards.pt",
-   "price": "20.00",
-   "store": "Gatorcards",
-   "title": "30th Celebration Mini Tin",
-   "url": "https://gatorcards.pt/products/30th-celebration-mini-tin"
-  },
   "https://gatorcards.pt/products/30th-celebration-poster-collection": {
    "available": false,
    "domain": "gatorcards.pt",
@@ -743,14 +743,6 @@
    "store": "Gatorcards",
    "title": "30th Celebration Sylveon Ex Tin",
    "url": "https://gatorcards.pt/products/30th-celebration-sylveon-ex-tin"
-  },
-  "https://geekhaven.pt/products/pokemon-30th-celebration-2-pack-blister": {
-   "available": false,
-   "domain": "geekhaven.pt",
-   "price": "18.00",
-   "store": "Geekhaven",
-   "title": "Pokémon 30th Celebration 2 Pack Blister",
-   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-2-pack-blister"
   },
   "https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle": {
    "available": true,
@@ -775,6 +767,14 @@
    "store": "Geekhaven",
    "title": "Pokémon 30th Celebration Elite Trainer Box",
    "url": "https://geekhaven.pt/products/pokemon-30th-celebration-elite-trainer-box"
+  },
+  "https://geekhaven.pt/products/pokemon-30th-celebration-espeon-ex-battle-deck": {
+   "available": true,
+   "domain": "geekhaven.pt",
+   "price": "35.00",
+   "store": "Geekhaven",
+   "title": "Pokémon 30th Celebration Espeon Ex Battle Deck",
+   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-espeon-ex-battle-deck"
   },
   "https://geekhaven.pt/products/pokemon-30th-celebration-ex-box-greninja": {
    "available": false,
@@ -824,14 +824,6 @@
    "title": "Pokémon 30th Celebration Mini Tin Day",
    "url": "https://geekhaven.pt/products/pokemon-30th-celebration-mini-tin"
   },
-  "https://geekhaven.pt/products/pokemon-30th-celebration-poster-collection": {
-   "available": true,
-   "domain": "geekhaven.pt",
-   "price": "32.00",
-   "store": "Geekhaven",
-   "title": "Pokémon 30th Celebration Poster Collection",
-   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-poster-collection"
-  },
   "https://geekhaven.pt/products/pokemon-30th-celebration-sylveon-ex-tin": {
    "available": true,
    "domain": "geekhaven.pt",
@@ -840,6 +832,14 @@
    "title": "Pokémon 30th Celebration Sylveon Ex Tin",
    "url": "https://geekhaven.pt/products/pokemon-30th-celebration-sylveon-ex-tin"
   },
+  "https://geekhaven.pt/products/pokemon-30th-celebration-ultra-premium-collection-day": {
+   "available": false,
+   "domain": "geekhaven.pt",
+   "price": "315.00",
+   "store": "Geekhaven",
+   "title": "Pokémon 30th Celebration Ultra Premium Collection Day",
+   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-ultra-premium-collection-day"
+  },
   "https://geekhaven.pt/products/pokemon-30th-celebration-ultra-premium-collection-night": {
    "available": false,
    "domain": "geekhaven.pt",
@@ -847,6 +847,14 @@
    "store": "Geekhaven",
    "title": "Pokémon 30th Celebration Ultra Premium Collection Night",
    "url": "https://geekhaven.pt/products/pokemon-30th-celebration-ultra-premium-collection-night"
+  },
+  "https://geekhaven.pt/products/pokemon-30th-celebration-umbreon-ex-battle-deck": {
+   "available": true,
+   "domain": "geekhaven.pt",
+   "price": "35.00",
+   "store": "Geekhaven",
+   "title": "Pokémon 30th Celebration Umbreon Ex Battle Deck",
+   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-umbreon-ex-battle-deck"
   },
   "https://gglounge.pt/product/pokemon-30th-celebration-espeon-ex-battle-deck-en/": {
    "available": true,
@@ -857,7 +865,7 @@
    "url": "https://gglounge.pt/product/pokemon-30th-celebration-espeon-ex-battle-deck-en/"
   },
   "https://gglounge.pt/product/pokemon-30th-celebration-umbreon-ex-battle-deck-en/": {
-   "available": true,
+   "available": false,
    "domain": "gglounge.pt",
    "price": "32.49",
    "store": "GgLounge",
@@ -935,6 +943,54 @@
    "store": "Kaissa",
    "title": "30th Celebration",
    "url": "https://kaissa.gr/b2b_gr/paichnidia-me-kartes/pokemon/30th-celebration.html"
+  },
+  "https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-coin-set-chines-pre-reserva": {
+   "available": false,
+   "domain": "lojasenhorgato.pt",
+   "price": "22.00",
+   "store": "SenhorGato",
+   "title": "Pokémon TCG - 30th Anniversary Coin Set - Chinês",
+   "url": "https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-coin-set-chines-pre-reserva"
+  },
+  "https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-dream-painting-figure-chines-pre-reserva": {
+   "available": false,
+   "domain": "lojasenhorgato.pt",
+   "price": "35.00",
+   "store": "SenhorGato",
+   "title": "Pokémon TCG - 30th Anniversary Dream Painting Figure - Chinês",
+   "url": "https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-dream-painting-figure-chines-pre-reserva"
+  },
+  "https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-umbreon-espeon-collection-box-chines-pre-reserva": {
+   "available": false,
+   "domain": "lojasenhorgato.pt",
+   "price": "190.00",
+   "store": "SenhorGato",
+   "title": "Pokémon TCG - 30th Anniversary Umbreon & Espeon Collection Box - Chinês",
+   "url": "https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-umbreon-espeon-collection-box-chines-pre-reserva"
+  },
+  "https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-1-chinese": {
+   "available": true,
+   "domain": "lojasenhorgato.pt",
+   "price": "15.00",
+   "store": "SenhorGato",
+   "title": "TCG Pokémon - 30th Anniversary First Partner Series 1 - Chinese",
+   "url": "https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-1-chinese"
+  },
+  "https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-2-chinese": {
+   "available": true,
+   "domain": "lojasenhorgato.pt",
+   "price": "15.00",
+   "store": "SenhorGato",
+   "title": "TCG Pokémon - 30th Anniversary First Partner Series 2 - Chinese",
+   "url": "https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-2-chinese"
+  },
+  "https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-3-chinese": {
+   "available": true,
+   "domain": "lojasenhorgato.pt",
+   "price": "15.00",
+   "store": "SenhorGato",
+   "title": "TCG Pokémon - 30th Anniversary First Partner Series 3 - Chinese",
+   "url": "https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-3-chinese"
   },
   "https://lootlab.pt/p/pokemon-30th-anniversary-celebration-original-partner-card-set-vol-1": {
    "available": false,
@@ -1720,6 +1776,14 @@
    "title": "Ditto Premium Collection 30th Celebration",
    "url": "https://pokeboxstore.pt/produto/ditto-premium-collection-30th-celebration/"
   },
+  "https://pokeboxstore.pt/produto/funism-30th-anniversary-blind-box/": {
+   "available": null,
+   "domain": "pokeboxstore.pt",
+   "price": null,
+   "store": "PokeboxStore",
+   "title": "Funism 30th Anniversary – Figura Blind Box",
+   "url": "https://pokeboxstore.pt/produto/funism-30th-anniversary-blind-box/"
+  },
   "https://pokeboxstore.pt/produto/gengar-glitter-battle-figure-30th-anniversary-750-cm/": {
    "available": null,
    "domain": "pokeboxstore.pt",
@@ -1799,14 +1863,6 @@
    "store": "PokeboxStore",
    "title": "Pikachu + Ditto – Bandai Figures 30th Anniversary Series 2",
    "url": "https://pokeboxstore.pt/produto/pikachu-ditto-bandai-figures-30th-anniversary-series-2/"
-  },
-  "https://pokeboxstore.pt/produto/pikachu-eevee-bandai-figures-30th-anniversary-series-2/": {
-   "available": null,
-   "domain": "pokeboxstore.pt",
-   "price": null,
-   "store": "PokeboxStore",
-   "title": "Pikachu Eevee – Bandai Figures 30th Anniversary Series 2",
-   "url": "https://pokeboxstore.pt/produto/pikachu-eevee-bandai-figures-30th-anniversary-series-2/"
   },
   "https://pokeboxstore.pt/produto/pikachu-glitter-battle-figure-30th-anniversary-750-cm/": {
    "available": null,
@@ -1992,13 +2048,13 @@
    "title": "30th Celebration Elite Trainer Box",
    "url": "https://psydeck.com/products/30th-celebration-elite-trainer-box"
   },
-  "https://psydeck.com/products/30th-celebration-espeon-ex-battle-deck": {
-   "available": true,
+  "https://psydeck.com/products/30th-celebration-elite-trainer-box-embalagem-danificada": {
+   "available": false,
    "domain": "psydeck.com",
-   "price": "48.00",
+   "price": "115.00",
    "store": "Psydeck",
-   "title": "30th Celebration Espeon ex Battle Deck",
-   "url": "https://psydeck.com/products/30th-celebration-espeon-ex-battle-deck"
+   "title": "30th Celebration Elite Trainer Box (Embalagem danificada)",
+   "url": "https://psydeck.com/products/30th-celebration-elite-trainer-box-embalagem-danificada"
   },
   "https://psydeck.com/products/30th-celebration-ex-box-greninja-ex": {
    "available": true,
@@ -2040,6 +2096,14 @@
    "title": "30th Celebration Poster Collection",
    "url": "https://psydeck.com/products/30th-celebration-poster-collection-2"
   },
+  "https://psydeck.com/products/30th-celebration-ultra-premium-collection-day": {
+   "available": false,
+   "domain": "psydeck.com",
+   "price": "370.00",
+   "store": "Psydeck",
+   "title": "30th Celebration Ultra-Premium Collection Day",
+   "url": "https://psydeck.com/products/30th-celebration-ultra-premium-collection-day"
+  },
   "https://psydeck.com/products/30th-celebration-ultra-premium-collection-night": {
    "available": false,
    "domain": "psydeck.com",
@@ -2055,6 +2119,38 @@
    "store": "Psydeck",
    "title": "30th Celebration Umbreon ex Battle Deck",
    "url": "https://psydeck.com/products/30th-celebration-umbreon-ex-battle-deck"
+  },
+  "https://tcg-family.com/products/30th-celebration-battle-deck": {
+   "available": true,
+   "domain": "tcg-family.com",
+   "price": "49.00",
+   "store": "TCGFamily",
+   "title": "30th Celebration - Battle Deck",
+   "url": "https://tcg-family.com/products/30th-celebration-battle-deck"
+  },
+  "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-booster-box-chinese-ver": {
+   "available": false,
+   "domain": "tcg-family.com",
+   "price": "111.00",
+   "store": "TCGFamily",
+   "title": "Pokémon TCG 30th Anniversary Celebration Booster Box Chinese Ver",
+   "url": "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-booster-box-chinese-ver"
+  },
+  "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-coin-set-chinese-ver": {
+   "available": true,
+   "domain": "tcg-family.com",
+   "price": "21.00",
+   "store": "TCGFamily",
+   "title": "Pokémon TCG 30th Anniversary Celebration Coin Set CHINESE Ver.",
+   "url": "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-coin-set-chinese-ver"
+  },
+  "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese": {
+   "available": true,
+   "domain": "tcg-family.com",
+   "price": "33.00",
+   "store": "TCGFamily",
+   "title": "Pokémon TCG – 30th Anniversary Dream Painting Pikachu Figure Set Blind Box (Simplified Chinese)",
+   "url": "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese"
   },
   "https://tcghaven.pt/30th-celebration-2-pack-blister-eng": {
    "available": null,
@@ -2248,37 +2344,45 @@
    "title": "Pokémon TCG: 30th Celebration Poster Collection €48,95",
    "url": "https://triplacegames.com/pokemon-tcg-30th-celebration-poster-collection"
   },
-  "https://www.mysticmirage.shop/pokemon-30th-celebration-mew-figure-collection-live-breaks/": {
+  "https://www.mysticmirage.shop/30th-celebration/": {
    "available": null,
    "domain": "mysticmirage.shop",
    "price": null,
    "store": "MysticMirage",
-   "title": "Pokémon 30th Celebration Mew Figure Collection (Live Breaks)",
-   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-mew-figure-collection-live-breaks/"
+   "title": "30th Celebration",
+   "url": "https://www.mysticmirage.shop/30th-celebration/"
   },
-  "https://www.mysticmirage.shop/pokemon-30th-celebration-mewtwo-figure-collection-live-breaks/": {
+  "https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-ditto-collection-booster-bundle/": {
    "available": null,
    "domain": "mysticmirage.shop",
    "price": null,
    "store": "MysticMirage",
-   "title": "Pokémon 30th Celebration Mewtwo Figure Collection (Live Breaks)",
-   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-mewtwo-figure-collection-live-breaks/"
+   "title": "Pokémon 30th Celebration Bundle (Ditto Collection & Booster Bundle)",
+   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-ditto-collection-booster-bundle/"
   },
-  "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-day-live-breaks-2/": {
-   "available": null,
+  "https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-etb-booster-bundle/": {
+   "available": true,
    "domain": "mysticmirage.shop",
    "price": null,
    "store": "MysticMirage",
-   "title": "Pokémon 30th Celebration Ultra Premium Collection Day (Live Breaks)",
-   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-day-live-breaks-2/"
+   "title": "Pokémon 30th Celebration Bundle (ETB + Booster Bundle)",
+   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-etb-booster-bundle/"
   },
-  "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-day-live-breaks/": {
+  "https://www.mysticmirage.shop/pokemon-30th-celebration-ditto-collection/": {
    "available": null,
    "domain": "mysticmirage.shop",
    "price": null,
    "store": "MysticMirage",
-   "title": "Pokémon 30th Celebration Ultra Premium Collection Day (Live Breaks)",
-   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-day-live-breaks/"
+   "title": "Pokémon 30th Celebration Ditto Collection",
+   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ditto-collection/"
+  },
+  "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night/": {
+   "available": true,
+   "domain": "mysticmirage.shop",
+   "price": null,
+   "store": "MysticMirage",
+   "title": "Pokémon 30th Celebration Ultra Premium Collection Night",
+   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night/"
   },
   "https://www.ohlicards.pt/produto/pokemon-30th-celebration-booster-bundle/": {
    "available": false,
@@ -2329,7 +2433,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-mini-tin-aleatorio/"
   }
  },
- "last_run": "2026-12-02 08:19 UTC",
+ "last_run": "2026-12-03 10:24 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
@@ -2366,7 +2470,7 @@
   "masterpacks.pt": "html:/search?q={q}",
   "mercadiagames.pt": "woo",
   "miniversos.pt": "shopify",
-  "mypopmania.pt": "html:/pesquisa?controller=search&s={q}",
+  "mypopmania.pt": "error",
   "mysticmirage.shop": "html:/search?q={q}",
   "ohlicards.pt": "woo",
   "oportogg.com": "shopify",
