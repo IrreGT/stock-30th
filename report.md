@@ -1,11 +1,11 @@
-# Estado do monitor — 2026-12-04 16:05 UTC
+# Estado do monitor — 2026-12-04 23:12 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
 | [AJogar](https://ajogar.com) | shopify | 12 | 2 |  |
-| [AnixWays](https://anixways.com) | woo | 27 | 5 |  |
-| [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
+| [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
+| [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 | ConnectTimeout: HTTPSConnectionPool(host='arkay.pt', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='arkay.pt', port=443) at 0x73 |
 | [Biridama](https://biridama.pt) | shopify | 13 | 11 |  |
 | [Brokards](https://brokards.com) | shopify | 13 | 8 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
@@ -15,13 +15,13 @@
 | [Colecionar](https://colecionar.pt) | error | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Conbini](https://conbini.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [Continente](https://continente.pt) | html:/search?q={q} | 0 | 0 |  |
-| [Diver](https://diver.pt) | presta | 8 | 6 |  |
+| [Diver](https://diver.pt) | presta | 8 | 7 |  |
 | [DrawPhase](https://drawphase.pt) | shopify | 0 | 0 |  |
 | [Drawstep](https://drawstep.com) | shopify | 7 | 1 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
 | [Gatorcards](https://gatorcards.pt) | shopify | 10 | 2 |  |
-| [Geekhaven](https://geekhaven.pt) | shopify | 14 | 6 |  |
+| [Geekhaven](https://geekhaven.pt) | shopify | 15 | 7 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
 | [God of Cards](https://godofcards.com) | shopify | 2 | 2 |  |
@@ -34,10 +34,10 @@
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
 | [MasterPacks](https://masterpacks.pt) | html:/search?q={q} | 0 | 0 |  |
-| [MercadiaGames](https://mercadiagames.pt) | woo | 15 | 15 |  |
+| [MercadiaGames](https://mercadiagames.pt) | woo | 14 | 14 |  |
 | [Miniversos](https://miniversos.pt) | shopify | 0 | 0 |  |
 | [MyPopMania](https://mypopmania.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
-| [MysticMirage](https://mysticmirage.shop) | html:/search?q={q} | 5 | 2 |  |
+| [MysticMirage](https://mysticmirage.shop) | html:/search?q={q} | 5 | 1 |  |
 | [OhliCards](https://ohlicards.pt) | woo | 6 | 1 |  |
 | [OPortoGG](https://oportogg.com) | shopify | 0 | 0 |  |
 | [Packpoint](https://packpoint.pt) | shopify | 0 | 0 |  |
@@ -60,7 +60,7 @@
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 |  |
 | [Totobayshop](https://totobayshop.com) | shopify | 0 | 0 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
-| [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
+| [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 0 | 0 | ReadTimeout: HTTPSConnectionPool(host='www.triplacegames.com', port=443): Read timed out. (read timeout=20) |
 | [UntradableStore](https://untradablestore.com) | shopify | 0 | 0 |  |
 | [VenturaCardGames](https://venturacardgames.com) | shopify | 0 | 0 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
@@ -70,12 +70,11 @@
 ## Produtos com stock agora
 
 - **AJogar** — [Pokemon 30th Anniversary Booster Pack of 6 Cards, Japanese](https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese) — 9.50€
-- **AJogar** — [Pokemon 30th Celebration Figure Collection - Mewtwo, English Edition](https://ajogar.com/products/pkm-30-figuremewtwo) — 89.99€
+- **AJogar** — [Pokemon 30th Celebration 2 Pack Blister - Eevee, English Edition](https://ajogar.com/products/pkm-30-2pkeevee) — 19.99€
 - **AnixWays** — [30th Celebration Poster Collection](https://anixways.com/product/30th-celebration-poster-collection/) — 35.92€
 - **AnixWays** — [30th Celebration: Espeon EX Battle Deck](https://anixways.com/product/30th-celebration-espeon-ex-battle-deck/) — 40.00€
 - **AnixWays** — [30th Celebration: Mew Figure Collection](https://anixways.com/product/30th-celebration-mew-figure-collection/) — 81.00€
 - **AnixWays** — [30th Celebration: Mewtwo Figure Collection](https://anixways.com/product/30th-celebration-mewtwo-figure-collection/) — 81.00€
-- **AnixWays** — [Pokémon Battle Figure Action Figure Multipack 30th Anniversary](https://anixways.com/product/pokemon-battle-figure-action-figure-multipack-30th-anniversary/) — 45.90€
 - **Biridama** — [30th Anniversary Celebration S-Chinese: Original Partner Card Set Vol.1](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-1) — 15.50€
 - **Biridama** — [30th Anniversary Celebration S-Chinese: Original Partner Card Set Vol.3](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-3) — 16.00€
 - **Biridama** — [30th Anniversary Celebration Simplified Chinese: Original Partner Card Set Vol.2](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-2) — 14.00€
@@ -97,6 +96,7 @@
 - **Brokards** — [Pokémon 30th Celebration Poster Collection](https://brokards.com/products/pokemon-30th-celebration-poster-collection) — 32.00€
 - **Charbinder** — [Pokémon TCG 30th Anniversary First Partner Card Set Vol. 1 (CN)](https://charbinder.com/products/pokemon-tcg-30th-anniversary-first-partner-card-set-vol-1-cn) — 17.90€
 - **Diver** — [PKM 30th Celebration Mini Tin](https://diver.pt/pt/pkm-tins/105981-pkm-30th-celebration-mini-tins.html) — 24,99 €€
+- **Diver** — [PKM 30th Celebration: Battle Deck EN](https://diver.pt/pt/pkm-special-editions/106281-pkm-30th-celebration-battle-deck-en.html) — 47,99 €€
 - **Diver** — [PKM 30th Celebration: Ditto Premium Collection EN](https://diver.pt/pt/pkm-special-editions/106277-pkm-30th-celebration-ditto-premium-collection-en.html) — 109,99 €€
 - **Diver** — [PKM 30th Celebration: Mew Figure Collection EN](https://diver.pt/pt/pkm-special-editions/106279-pkm-30th-celebration-mew-figure-collection-en.html) — 79,99 €€
 - **Diver** — [PKM 30th Celebration: Mewtwo Figure Collection EN](https://diver.pt/pt/pkm-special-editions/106278-pkm-30th-celebration-mewtwo-figure-collection-en.html) — 79,99 €€
@@ -108,6 +108,7 @@
 - **Geekhaven** — [Pokémon 30th Celebration Booster Bundle](https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle) — 55.00€
 - **Geekhaven** — [Pokémon 30th Celebration Espeon Ex Battle Deck](https://geekhaven.pt/products/pokemon-30th-celebration-espeon-ex-battle-deck) — 35.00€
 - **Geekhaven** — [Pokémon 30th Celebration Greninja Ex Tin](https://geekhaven.pt/products/pokemon-30th-celebration-greninja-ex-tin) — 40.00€
+- **Geekhaven** — [Pokémon 30th Celebration Mini Tin Day](https://geekhaven.pt/products/pokemon-30th-celebration-mini-tin) — 20.00€
 - **Geekhaven** — [Pokémon 30th Celebration Poster Collection](https://geekhaven.pt/products/pokemon-30th-celebration-poster-collection) — 32.00€
 - **Geekhaven** — [Pokémon 30th Celebration Sylveon Ex Tin](https://geekhaven.pt/products/pokemon-30th-celebration-sylveon-ex-tin) — 40.00€
 - **Geekhaven** — [Pokémon 30th Celebration Umbreon Ex Battle Deck](https://geekhaven.pt/products/pokemon-30th-celebration-umbreon-ex-battle-deck) — 35.00€
@@ -153,13 +154,11 @@
 - **MercadiaGames** — [Pokemon – 30th Celebration – Simplified Chinese Booster Box (20 Boosters)](https://mercadiagames.pt/produto/pokemon-30th-celebration-simplified-chinese-booster-box-20-boosters/) — 99.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Battle Deck – Espeon ex](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-battle-deck-espeon-ex/) — 34.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Battle Deck – Umbreon ex](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-battle-deck-umbreon-ex/) — 34.90€
-- **MercadiaGames** — [Pokémon TCG: 30th Celebration – Elite Trainer Box](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-elite-trainer-box/) — 119.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Figure Collection – Mew](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-figure-collection-mew/) — 59.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Figure Collection – Mewtwo](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-figure-collection-mewtwo/) — 59.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Greninja ex Box](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-greninja-ex-box/) — 59.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Mini Tin](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-mini-tin/) — 24.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Sylveon ex Box](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-sylveon-ex-box/) — 59.00€
-- **MysticMirage** — [Pokémon 30th Celebration Bundle (ETB + Booster Bundle)](https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-etb-booster-bundle/)
 - **MysticMirage** — [Pokémon 30th Celebration Ultra Premium Collection Night](https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night/)
 - **OhliCards** — [Pokémon 30th Celebration – Mewtwo Figure Collection (Inglês)](https://www.ohlicards.pt/produto/pokemon-30th-celebration-mewtwo-figure-collection-ingles/) — 69.99€
 - **PandaCollecting** — [30th Celebration Espeon ex and Umbreon ex Premium Deck Set](https://pandacollecting.com/product/30th-celebration-espeon-ex-and-umbreon-ex-premium-deck-set/)
