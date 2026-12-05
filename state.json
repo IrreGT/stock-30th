@@ -2121,7 +2121,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-mini-tin-aleatorio/"
   }
  },
- "last_run": "2026-12-04 23:12 UTC",
+ "last_run": "2026-12-05 04:29 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
@@ -2129,7 +2129,7 @@
   "arkay.pt": "html:/search?q={q}",
   "biridama.pt": "shopify",
   "brokards.com": "shopify",
-  "byulverse.eu": "html:/search?q={q}",
+  "byulverse.eu": "error",
   "cardfever.pt": "error",
   "centroxogo.pt": "html:/?s={q}&post_type=product",
   "charbinder.com": "shopify",

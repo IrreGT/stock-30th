@@ -1,14 +1,14 @@
-# Estado do monitor — 2026-12-04 23:12 UTC
+# Estado do monitor — 2026-12-05 04:29 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
 | [AJogar](https://ajogar.com) | shopify | 12 | 2 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
-| [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 | ConnectTimeout: HTTPSConnectionPool(host='arkay.pt', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='arkay.pt', port=443) at 0x73 |
+| [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 13 | 11 |  |
 | [Brokards](https://brokards.com) | shopify | 13 | 8 |  |
-| [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
+| [Byulverse](https://byulverse.eu) | error | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [CentroXogo](https://centroxogo.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [Charbinder](https://charbinder.com) | shopify | 1 | 1 |  |
@@ -60,7 +60,7 @@
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 |  |
 | [Totobayshop](https://totobayshop.com) | shopify | 0 | 0 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
-| [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 0 | 0 | ReadTimeout: HTTPSConnectionPool(host='www.triplacegames.com', port=443): Read timed out. (read timeout=20) |
+| [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
 | [UntradableStore](https://untradablestore.com) | shopify | 0 | 0 |  |
 | [VenturaCardGames](https://venturacardgames.com) | shopify | 0 | 0 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
