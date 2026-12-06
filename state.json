@@ -2096,18 +2096,18 @@
    "title": "30th Celebration Ultra-Premium Collection Day",
    "url": "https://psydeck.com/products/30th-celebration-ultra-premium-collection-day"
   },
-  "https://psydeck.com/products/30th-celebration-umbreon-ex-battle-deck": {
-   "available": true,
+  "https://psydeck.com/products/30th-celebration-ultra-premium-collection-night": {
+   "available": false,
    "domain": "psydeck.com",
-   "price": "48.00",
+   "price": "370.00",
    "store": "Psydeck",
-   "title": "30th Celebration Umbreon ex Battle Deck",
-   "url": "https://psydeck.com/products/30th-celebration-umbreon-ex-battle-deck"
+   "title": "30th Celebration Ultra-Premium Collection Night",
+   "url": "https://psydeck.com/products/30th-celebration-ultra-premium-collection-night"
   },
   "https://tcg-family.com/products/30th-celebration-battle-deck": {
    "available": true,
    "domain": "tcg-family.com",
-   "price": "49.00",
+   "price": "48.00",
    "store": "TCGFamily",
    "title": "30th Celebration - Battle Deck",
    "url": "https://tcg-family.com/products/30th-celebration-battle-deck"
@@ -2123,7 +2123,7 @@
   "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese": {
    "available": true,
    "domain": "tcg-family.com",
-   "price": "33.00",
+   "price": "32.00",
    "store": "TCGFamily",
    "title": "Pokémon TCG – 30th Anniversary Dream Painting Pikachu Figure Set Blind Box (Simplified Chinese)",
    "url": "https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese"
@@ -2295,6 +2295,14 @@
    "store": "TemplarsArena",
    "title": "Pokémon: 30th Celebration Mewtwo Figure Collection",
    "url": "https://templarsarena.com/products/pokemon-30th-celebration-mew"
+  },
+  "https://templarsarena.com/products/pokemon-30th-celebration-mew-figure-collection": {
+   "available": true,
+   "domain": "templarsarena.com",
+   "price": "64.90",
+   "store": "TemplarsArena",
+   "title": "Pokémon: 30th Celebration Mew Figure collection",
+   "url": "https://templarsarena.com/products/pokemon-30th-celebration-mew-figure-collection"
   },
   "https://templarsarena.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon": {
    "available": true,
@@ -2633,7 +2641,7 @@
    "url": "https://versusgamecenter.pt/products/pokemon-tcg-30th-celebration-battle-deck-umbreon-ex-en"
   },
   "https://versusgamecenter.pt/products/pokemon-tcg-30th-celebration-booster-bundle-en": {
-   "available": false,
+   "available": true,
    "domain": "versusgamecenter.pt",
    "price": "69.90",
    "store": "VersusGameCenter",
@@ -2712,13 +2720,13 @@
    "title": "Pokémon 30th Celebration Ditto Collection",
    "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ditto-collection/"
   },
-  "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night/": {
-   "available": true,
+  "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night-live-breaks/": {
+   "available": null,
    "domain": "mysticmirage.shop",
    "price": null,
    "store": "MysticMirage",
-   "title": "Pokémon 30th Celebration Ultra Premium Collection Night",
-   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night/"
+   "title": "Pokémon 30th Celebration Ultra Premium Collection Night (Live Breaks)",
+   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-ultra-premium-collection-night-live-breaks/"
   },
   "https://www.ohlicards.pt/produto/pokemon-30th-celebration-booster-bundle/": {
    "available": false,
@@ -2769,7 +2777,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-mini-tin-aleatorio/"
   }
  },
- "last_run": "2026-12-06 10:58 UTC",
+ "last_run": "2026-12-06 19:10 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
