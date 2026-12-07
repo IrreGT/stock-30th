@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-07 01:13 UTC
+# Estado do monitor — 2026-12-07 09:56 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 | [LojaDosPops](https://lojadospops.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [LootLab](https://lootlab.pt) | html:/search?q={q} | 10 | 5 |  |
 | [LostForgeStore](https://lostforgestore.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
-| [LotusValley](https://lotusvalley.pt) | woo | 15 | 15 |  |
+| [LotusValley](https://lotusvalley.pt) | woo | 13 | 13 |  |
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
 | [MasterPacks](https://masterpacks.pt) | html:/search?q={q} | 0 | 0 |  |
@@ -121,13 +121,11 @@
 - **LootLab** — [Pokémon 30th Celebration: Ditto Premium Collection](https://lootlab.pt/p/pokemon-30th-celebration-ditto-premium-collection)
 - **LootLab** — [Pokémon 30th Celebration: Mew Figure Collection](https://lootlab.pt/p/pokemon-30th-celebration-mew-figure-collection)
 - **LootLab** — [Pokémon 30th Celebration: Mewtwo Figure Collection](https://lootlab.pt/p/pokemon-30th-celebration-mewtwo-figure-collection)
-- **LotusValley** — [30th Celebration Alolan Exeggutor Tech Sticker Collection](https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/) — 44.90€
 - **LotusValley** — [30th Celebration Booster Bundle](https://lotusvalley.pt/produto/30th-celebration-booster-bundle/) — 65.00€
 - **LotusValley** — [30th Celebration Ditto Premium Collection](https://lotusvalley.pt/produto/30th-celebration-ditto-premium-collection/) — 90.00€
 - **LotusValley** — [30th Celebration Eevee 2-Pack Blister](https://lotusvalley.pt/produto/30th-celebration-eevee-2-pack-blister/) — 29.90€
 - **LotusValley** — [30th Celebration Elite Trainer Box](https://lotusvalley.pt/produto/30th-celebration/) — 149.90€
 - **LotusValley** — [30th Celebration Greninja ex Box](https://lotusvalley.pt/produto/30th-celebration-greninja-ex-box/) — 45.00€
-- **LotusValley** — [30th Celebration Lucario Tech Sticker Collection](https://lotusvalley.pt/produto/30th-celebration-lucario-tech-sticker-collection/) — 44.90€
 - **LotusValley** — [30th Celebration Mew Figure Collection](https://lotusvalley.pt/produto/30th-celebration-mew-figure-collection/) — 75.00€
 - **LotusValley** — [30th Celebration Mewtwo Figure Collection](https://lotusvalley.pt/produto/30th-celebration-mewtwo-figure-collection/) — 75.00€
 - **LotusValley** — [30th Celebration Mini Tin (Arte Aleatória)](https://lotusvalley.pt/produto/30th-celebration-mini-tin-arte-aleatoria/) — 25.00€

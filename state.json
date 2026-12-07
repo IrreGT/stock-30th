@@ -1008,14 +1008,6 @@
    "title": "PROMOÇÃO Pokémon 30th Celebration Poster Collection",
    "url": "https://lootlab.pt/p/pokemon-30th-celebration-poster-collection"
   },
-  "https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/": {
-   "available": true,
-   "domain": "lotusvalley.pt",
-   "price": "44.90",
-   "store": "LotusValley",
-   "title": "30th Celebration Alolan Exeggutor Tech Sticker Collection",
-   "url": "https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/"
-  },
   "https://lotusvalley.pt/produto/30th-celebration-booster-bundle/": {
    "available": true,
    "domain": "lotusvalley.pt",
@@ -1055,14 +1047,6 @@
    "store": "LotusValley",
    "title": "30th Celebration Greninja ex Box",
    "url": "https://lotusvalley.pt/produto/30th-celebration-greninja-ex-box/"
-  },
-  "https://lotusvalley.pt/produto/30th-celebration-lucario-tech-sticker-collection/": {
-   "available": true,
-   "domain": "lotusvalley.pt",
-   "price": "44.90",
-   "store": "LotusValley",
-   "title": "30th Celebration Lucario Tech Sticker Collection",
-   "url": "https://lotusvalley.pt/produto/30th-celebration-lucario-tech-sticker-collection/"
   },
   "https://lotusvalley.pt/produto/30th-celebration-mew-figure-collection/": {
    "available": true,
@@ -2113,7 +2097,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-mini-tin-aleatorio/"
   }
  },
- "last_run": "2026-12-07 01:13 UTC",
+ "last_run": "2026-12-07 09:56 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
