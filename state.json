@@ -80,14 +80,6 @@
    "title": "Pokemon 30th Celebration Poster Collection, English Edition",
    "url": "https://ajogar.com/products/pkm-30-poster"
   },
-  "https://ajogar.com/products/pkm-30-ultrant": {
-   "available": false,
-   "domain": "ajogar.com",
-   "price": "399.99",
-   "store": "AJogar",
-   "title": "Pokemon 30th Celebration Night Ultra Premium Collection, English Edition",
-   "url": "https://ajogar.com/products/pkm-30-ultrant"
-  },
   "https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese": {
    "available": true,
    "domain": "ajogar.com",
@@ -449,7 +441,7 @@
    "url": "https://brokards.com/products/pokemon-30th-celebration-figure-collection-mewtwo"
   },
   "https://brokards.com/products/pokemon-30th-celebration-greninja-ex-tin": {
-   "available": true,
+   "available": false,
    "domain": "brokards.com",
    "price": "40.00",
    "store": "Brokards",
@@ -2385,7 +2377,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-08 08:39 UTC",
+ "last_run": "2026-12-08 20:53 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
