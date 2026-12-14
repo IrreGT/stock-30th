@@ -64,14 +64,6 @@
    "title": "Pokemon 30th Celebration Ex Tin - Sylveon, English Edition",
    "url": "https://ajogar.com/products/pkm-30-extinsylveon"
   },
-  "https://ajogar.com/products/pkm-30-mini1": {
-   "available": false,
-   "domain": "ajogar.com",
-   "price": "19.99",
-   "store": "AJogar",
-   "title": "Pokemon 30th Celebration Mini Tin - Espeon & Meowth, English Edition",
-   "url": "https://ajogar.com/products/pkm-30-mini1"
-  },
   "https://ajogar.com/products/pkm-30-mini5": {
    "available": false,
    "domain": "ajogar.com",
@@ -91,7 +83,7 @@
   "https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese": {
    "available": true,
    "domain": "ajogar.com",
-   "price": "8.50",
+   "price": "9.00",
    "store": "AJogar",
    "title": "Pokemon 30th Anniversary Booster Pack of 6 Cards, Japanese",
    "url": "https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese"
@@ -439,14 +431,6 @@
    "store": "Brokards",
    "title": "Pokémon 30th Celebration Ex Box Greninja",
    "url": "https://brokards.com/products/pokemon-30th-celebration-ex-box-greninja"
-  },
-  "https://brokards.com/products/pokemon-30th-celebration-figure-collection-mew": {
-   "available": true,
-   "domain": "brokards.com",
-   "price": "60.00",
-   "store": "Brokards",
-   "title": "Pokémon 30th Celebration Figure Collection Mew",
-   "url": "https://brokards.com/products/pokemon-30th-celebration-figure-collection-mew"
   },
   "https://brokards.com/products/pokemon-30th-celebration-figure-collection-mewtwo": {
    "available": false,
@@ -1784,6 +1768,14 @@
    "title": "30th Celebration Poster Collection",
    "url": "https://pokelotas.com/products/30th-celebration-poster-collection"
   },
+  "https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box": {
+   "available": true,
+   "domain": "pokelotas.com",
+   "price": "96.99",
+   "store": "Pokelotas",
+   "title": "30th Celebration Simplified Chinese Booster Box",
+   "url": "https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box"
+  },
   "https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia": {
    "available": true,
    "domain": "pokelotas.com",
@@ -2192,14 +2184,6 @@
    "title": "30th Celebration ex Tin - Sylveon",
    "url": "https://totobayshop.com/products/30th-celebration-tin-sylveon"
   },
-  "https://totobayshop.com/products/tech-sticker-30th-celebration": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "35.99",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Tech Sticker Lucario",
-   "url": "https://totobayshop.com/products/tech-sticker-30th-celebration"
-  },
   "https://triplacegames.com/pkm-30th-celebration-ditto-premium-collection-en": {
    "available": null,
    "domain": "triplacegames.com",
@@ -2577,7 +2561,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-13 14:23 UTC",
+ "last_run": "2026-12-14 05:14 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
