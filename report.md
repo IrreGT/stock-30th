@@ -1,9 +1,9 @@
-# Estado do monitor — 2026-12-14 22:55 UTC
+# Estado do monitor — 2026-12-15 16:28 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
-| [AJogar](https://ajogar.com) | shopify | 11 | 3 |  |
+| [AJogar](https://ajogar.com) | shopify | 14 | 4 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 12 | 9 |  |
@@ -42,7 +42,7 @@
 | [OPortoGG](https://oportogg.com) | shopify | 0 | 0 |  |
 | [Packpoint](https://packpoint.pt) | shopify | 0 | 0 |  |
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 3 |  |
-| [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
+| [Papelinho](https://papelinho.pt) | presta | 2 | 2 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
 | [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 43 | 0 |  |
 | [Pokelotas](https://pokelotas.com) | shopify | 0 | 0 |  |
@@ -72,6 +72,7 @@
 - **AJogar** — [Pokemon 30th Anniversary Booster Pack of 6 Cards, Japanese](https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese) — 9.00€
 - **AJogar** — [Pokemon 30th Celebration 2 Pack Blister - Eevee, English Edition](https://ajogar.com/products/pkm-30-2pkeevee) — 19.99€
 - **AJogar** — [Pokemon 30th Celebration Battle Deck - Espeon ex, English Edition](https://ajogar.com/products/pkm-30-battleespeon) — 29.99€
+- **AJogar** — [Pokemon 30th Celebration Elite Trainer Box, English Edition](https://ajogar.com/products/pkm-30-etb) — 169.99€
 - **AnixWays** — [30th Celebration Poster Collection](https://anixways.com/product/30th-celebration-poster-collection/) — 44.90€
 - **AnixWays** — [30th Celebration: Espeon EX Battle Deck](https://anixways.com/product/30th-celebration-espeon-ex-battle-deck/) — 40.00€
 - **AnixWays** — [30th Celebration: Mew Figure Collection](https://anixways.com/product/30th-celebration-mew-figure-collection/) — 90.00€
@@ -141,3 +142,4 @@
 - **PandaCollecting** — [30th Celebration Simplified Chinese Espeon ex Luxury Set](https://pandacollecting.com/product/30th-celebration-simplified-chinese-espeon-ex-luxury-set/)
 - **PandaCollecting** — [Pikachu 30th Celebration Plush Key Chain](https://pandacollecting.com/product/pikachu-30th-celebration-plush-key-chain/)
 - **Papelinho** — [Latinha Pokémon TCG 30th Celebration – Mini Tin (Sortido) | 1 Un.](https://papelinho.pt/jogos-brinquedos/jogos-de-cartas/latinha-pokemontcg-30thcelebration-1u) — 24,90 €€
+- **Papelinho** — [Pokémon TCG 30th Celebration Figure Collection | Mew e Mewtwo 1 und.](https://papelinho.pt/jogos-brinquedos/jogos-de-cartas/pokemon-tcg-30th-celebration-figure-collection-mew-e-mewtwo-1-und#/75-pack_pokemon-mewtwo) — 79,99 €€
