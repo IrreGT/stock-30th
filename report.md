@@ -1,9 +1,9 @@
-# Estado do monitor — 2026-12-17 18:41 UTC
+# Estado do monitor — 2026-12-17 22:34 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
-| [AJogar](https://ajogar.com) | shopify | 13 | 5 |  |
+| [AJogar](https://ajogar.com) | shopify | 12 | 5 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 12 | 10 |  |
@@ -45,7 +45,7 @@
 | [Papelinho](https://papelinho.pt) | presta | 2 | 2 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
 | [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 43 | 40 |  |
-| [Pokelotas](https://pokelotas.com) | shopify | 10 | 3 |  |
+| [Pokelotas](https://pokelotas.com) | shopify | 0 | 0 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 0 | 0 |  |
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
@@ -195,6 +195,3 @@
 - **PokeboxStore** — [Treecko - Bandai Figures 30th Anniversary Series 3](https://pokeboxstore.pt/produto/treecko-bandai-figures-30th-anniversary-series-3/)
 - **PokeboxStore** — [Turtwig - Bandai Figures 30th Anniversary Series 3](https://pokeboxstore.pt/produto/turtwig-bandai-figures-30th-anniversary-series-3/)
 - **PokeboxStore** — [Umbreon Glitter Battle Figura - 30th Anniversary (7,50 cm)](https://pokeboxstore.pt/produto/umbreon-glitter-battle-figure-30th-anniversary-750-cm/)
-- **Pokelotas** — [30th Celebration Simplified Chinese Booster Box](https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box) — 96.99€
-- **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
-- **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
