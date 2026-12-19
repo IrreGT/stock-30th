@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-19 17:41 UTC
+# Estado do monitor — 2026-12-19 20:35 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 | [Conbini](https://conbini.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [Continente](https://continente.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Diver](https://diver.pt) | presta | 9 | 8 |  |
-| [DrawPhase](https://drawphase.pt) | shopify | 0 | 0 |  |
+| [DrawPhase](https://drawphase.pt) | shopify | 6 | 6 |  |
 | [Drawstep](https://drawstep.com) | shopify | 4 | 2 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
@@ -99,6 +99,12 @@
 - **Diver** — [PKM 30th Celebration: Mewtwo Figure Collection EN](https://diver.pt/pt/pkm-special-editions/106278-pkm-30th-celebration-mewtwo-figure-collection-en.html) — 79,99 €€
 - **Diver** — [PKM 30th Celebration: Ultra-Premium Collection - DAY EN](https://diver.pt/pt/pkm-special-editions/106266-pkm-30th-celebration-ultra-premium-collection-day-en.html) — 379,95 €€
 - **Diver** — [PKM 30th Celebration: Ultra-Premium Collection - NIGHT EN](https://diver.pt/pt/pkm-special-editions/106268-pkm-30th-celebration-ultra-premium-collection-night-en.html) — 379,95 €€
+- **DrawPhase** — [Pokémon TCG: 30th Celebration Booster Bundle](https://drawphase.pt/products/pokemon-tcg-30th-celebration-booster-bundle) — 55.00€
+- **DrawPhase** — [Pokémon TCG: 30th Celebration Ditto Premium Collection](https://drawphase.pt/products/pokemon-tcg-30th-celebration-ditto-premium-collection) — 80.00€
+- **DrawPhase** — [Pokémon TCG: 30th Celebration Figure Collection Mewtwo](https://drawphase.pt/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo) — 70.00€
+- **DrawPhase** — [Pokémon TCG: 30th Celebration Greninja ex Box](https://drawphase.pt/products/pokemon-tcg-30th-celebration-greninja-ex-box) — 40.00€
+- **DrawPhase** — [Pokémon TCG: 30th Celebration Poster Collection](https://drawphase.pt/products/pokemon-tcg-30th-celebration-poster-collection) — 35.00€
+- **DrawPhase** — [Pokémon TCG: 30th Celebration Sylveon ex Box](https://drawphase.pt/products/pokemon-tcg-30th-celebration-sylveon-ex-box) — 40.00€
 - **Drawstep** — [PKM - 30th Celebration - Poster Collection](https://drawstep.com/products/pkm-30th-anniversary-poster-collection) — 35.00€
 - **Drawstep** — [PKM - 30th Celebration Mini Tin (Arte Aleatória)](https://drawstep.com/products/pkm-30th-celebration-mini-tin-arte-aleatoria) — 20.00€
 - **Gatorcards** — [30th Celebration Booster Bundle](https://gatorcards.pt/products/30th-celebration-booster-bundle) — 66.60€
