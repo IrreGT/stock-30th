@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-19 23:30 UTC
+# Estado do monitor — 2026-12-20 02:17 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -56,13 +56,13 @@
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
 | [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
-| [TemplarsArena](https://templarsarena.com) | shopify | 10 | 8 |  |
+| [TemplarsArena](https://templarsarena.com) | shopify | 9 | 7 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 |  |
-| [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
+| [Totobayshop](https://totobayshop.com) | shopify | 0 | 0 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
-| [UntradableStore](https://untradablestore.com) | shopify | 9 | 0 |  |
-| [VenturaCardGames](https://venturacardgames.com) | shopify | 5 | 5 |  |
+| [UntradableStore](https://untradablestore.com) | shopify | 0 | 0 |  |
+| [VenturaCardGames](https://venturacardgames.com) | shopify | 0 | 0 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
 | [WeatherlightGames](https://weatherlightgames.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [ZukaCards](https://zukacards.com) | shopify | 0 | 0 |  |
@@ -220,7 +220,6 @@
 - **TCGFamily** — [Pokémon 30th Celebration: Mini Tins](https://tcg-family.com/products/pokemon-30th-celebration-mini-tins) — 23.00€
 - **TCGFamily** — [Pokémon TCG 30th Anniversary Celebration Coin Set CHINESE Ver.](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-coin-set-chinese-ver) — 21.00€
 - **TCGFamily** — [Pokémon TCG – 30th Anniversary Dream Painting Pikachu Figure Set Blind Box (Simplified Chinese)](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese) — 32.00€
-- **TemplarsArena** — [30th Celebration 2-Pack Blister Eevee](https://templarsarena.com/products/30th-celebration-2-pack-blister-eevee) — 30.00€
 - **TemplarsArena** — [30th Celebration Booster Bundle - English](https://templarsarena.com/products/30th-celebration-booster-bundle) — 69.90€
 - **TemplarsArena** — [30th Celebration Elite Trainer Box](https://templarsarena.com/products/30th-celebration-elite-trainer-box) — 140.00€
 - **TemplarsArena** — [30th Celebration Poster Collection](https://templarsarena.com/products/30th-celebration-poster-collection) — 40.00€
@@ -228,11 +227,3 @@
 - **TemplarsArena** — [30th Celebration: Sylveon ex Box](https://templarsarena.com/products/30th-celebration-sylveon-ex-box) — 39.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration Espeon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck) — 29.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration booster](https://templarsarena.com/products/pokemon-30th-celebration-booster) — 9.90€
-- **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
-- **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
-- **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
-- **VenturaCardGames** — [Pokémon TCG 30th Celebration Elite Trainer Box English](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box-english) — 149.90€
-- **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Exeggutor](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en-exeggutor) — 29.90€
-- **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Lucario](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en) — 29.90€
-- **VenturaCardGames** — [Pokémon TCG: 30th Celebration Ditto Premium Collection (EN)](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-en) — 89.90€
-- **VenturaCardGames** — [Pokémon TCG: 30th Celebration Figure Collection – Mew (EN)](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-figure-collection-mew-en) — 59.90€
