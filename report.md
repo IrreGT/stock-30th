@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-20 08:27 UTC
+# Estado do monitor — 2026-12-20 14:45 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -6,7 +6,7 @@
 | [AJogar](https://ajogar.com) | shopify | 11 | 2 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
-| [Biridama](https://biridama.pt) | shopify | 11 | 9 |  |
+| [Biridama](https://biridama.pt) | shopify | 12 | 10 |  |
 | [Brokards](https://brokards.com) | shopify | 11 | 6 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -21,7 +21,7 @@
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
 | [Gatorcards](https://gatorcards.pt) | shopify | 9 | 2 |  |
-| [Geekhaven](https://geekhaven.pt) | shopify | 11 | 5 |  |
+| [Geekhaven](https://geekhaven.pt) | shopify | 12 | 5 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
 | [God of Cards](https://godofcards.com) | shopify | 2 | 2 |  |
@@ -34,20 +34,20 @@
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
 | [MasterPacks](https://masterpacks.pt) | html:/search?q={q} | 0 | 0 |  |
-| [MercadiaGames](https://mercadiagames.pt) | woo | 20 | 20 |  |
+| [MercadiaGames](https://mercadiagames.pt) | woo | 19 | 19 |  |
 | [Miniversos](https://miniversos.pt) | shopify | 0 | 0 |  |
 | [MyPopMania](https://mypopmania.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [MysticMirage](https://mysticmirage.shop) | html:/search?q={q} | 2 | 0 |  |
-| [OhliCards](https://ohlicards.pt) | woo | 7 | 3 |  |
+| [OhliCards](https://ohlicards.pt) | woo | 0 | 0 | ConnectTimeout: HTTPSConnectionPool(host='ohlicards.pt', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?search=30th+celebration&per_page=50 (Caused by ConnectTimeoutError(<HTT |
 | [OPortoGG](https://oportogg.com) | shopify | 7 | 2 |  |
 | [Packpoint](https://packpoint.pt) | shopify | 0 | 0 |  |
-| [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 3 |  |
+| [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 2 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
 | [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 43 | 40 |  |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
-| [Psydeck](https://psydeck.com) | shopify | 11 | 9 |  |
+| [Psydeck](https://psydeck.com) | shopify | 10 | 9 |  |
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
 | [RorizLair](https://rorizlair.com) | html:/search?q={q} | 0 | 0 |  |
 | [Rota151](https://rota151.pt) | woo | 0 | 0 |  |
@@ -56,7 +56,7 @@
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
 | [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
-| [TemplarsArena](https://templarsarena.com) | shopify | 10 | 8 |  |
+| [TemplarsArena](https://templarsarena.com) | shopify | 11 | 9 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 |  |
 | [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
@@ -75,6 +75,7 @@
 - **AnixWays** — [30th Celebration: Espeon EX Battle Deck](https://anixways.com/product/30th-celebration-espeon-ex-battle-deck/) — 40.00€
 - **AnixWays** — [30th Celebration: Mew Figure Collection](https://anixways.com/product/30th-celebration-mew-figure-collection/) — 90.00€
 - **AnixWays** — [30th Celebration: Mewtwo Figure Collection](https://anixways.com/product/30th-celebration-mewtwo-figure-collection/) — 90.00€
+- **Biridama** — [30th Anniversary Celebration S-Chinese: Original Partner Card Set Vol.1](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-1) — 15.50€
 - **Biridama** — [30th Anniversary Celebration Simplified Chinese: Original Partner Card Set Vol.2](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-2) — 14.00€
 - **Biridama** — [30th Celebration Booster](https://biridama.pt/products/30th-celebration-booster-s-chinese) — 5.50€
 - **Biridama** — [30th Celebration Booster Box S-Chinese](https://biridama.pt/products/30th-celebration-booster-box-s-chinese) — 111.00€
@@ -143,7 +144,6 @@
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Ditto Premium Collection](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-ditto-premium-collection/) — 79.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Elite Trainer Box](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-elite-trainer-box/) — 119.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Figure Collection – Mew](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-figure-collection-mew/) — 59.90€
-- **MercadiaGames** — [Pokémon TCG: 30th Celebration – Figure Collection – Mewtwo](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-figure-collection-mewtwo/) — 59.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Greninja ex Box](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-greninja-ex-box/) — 59.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Mini Tin](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-mini-tin/) — 24.90€
 - **MercadiaGames** — [Pokémon TCG: 30th Celebration – Sylveon ex Box](https://mercadiagames.pt/produto/pokemon-tcg-30th-celebration-sylveon-ex-box/) — 59.00€
@@ -155,6 +155,8 @@
 - **OhliCards** — [Pokémon 30th Celebration – Mewtwo Figure Collection (Inglês)](https://www.ohlicards.pt/produto/pokemon-30th-celebration-mewtwo-figure-collection-ingles/) — 64.99€
 - **OhliCards** — [Pokémon 30th Celebration – Poster Collection](https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/) — 34.99€
 - **PandaCollecting** — [30th Celebration Espeon ex and Umbreon ex Premium Deck Set](https://pandacollecting.com/product/30th-celebration-espeon-ex-and-umbreon-ex-premium-deck-set/)
+- **PandaCollecting** — [30th Celebration Simplified Chinese Booster Box](https://pandacollecting.com/product/30th-celebration-simplified-chinese-booster-box/)
+- **PandaCollecting** — [30th Celebration Simplified Chinese Coin Set](https://pandacollecting.com/product/30th-celebration-simplified-chinese-coin-set/)
 - **PandaCollecting** — [30th Celebration Simplified Chinese Espeon ex Luxury Set](https://pandacollecting.com/product/30th-celebration-simplified-chinese-espeon-ex-luxury-set/)
 - **PandaCollecting** — [Pikachu 30th Celebration Plush Key Chain](https://pandacollecting.com/product/pikachu-30th-celebration-plush-key-chain/)
 - **Papelinho** — [Latinha Pokémon TCG 30th Celebration – Mini Tin (Sortido) | 1 Un.](https://papelinho.pt/jogos-brinquedos/jogos-de-cartas/latinha-pokemontcg-30thcelebration-1u) — 24,90 €€
@@ -202,13 +204,13 @@
 - **Pokelotas** — [30th Celebration Simplified Chinese Booster Box](https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box) — 96.99€
 - **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
 - **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
-- **Psydeck** — [30th Celebration 2-Pack Blister Eevee](https://psydeck.com/products/30th-celebration-2-pack-blister-eevee) — 28.00€
 - **Psydeck** — [30th Celebration Booster Bundle](https://psydeck.com/products/30th-celebration-booster-bundle) — 69.90€
 - **Psydeck** — [30th Celebration Ditto Premium Collection](https://psydeck.com/products/30th-celebration-ditto-premium-collection) — 84.90€
 - **Psydeck** — [30th Celebration Elite Trainer Box](https://psydeck.com/products/30th-celebration-elite-trainer-box) — 114.90€
 - **Psydeck** — [30th Celebration Mini Tin Night](https://psydeck.com/products/30th-celebration-mini-tin-night) — 26.00€
 - **Psydeck** — [30th Celebration Poster Collection](https://psydeck.com/products/30th-celebration-poster-collection-2) — 35.00€
-- **Psydeck** — [30th Celebration ex Box Greninja ex](https://psydeck.com/products/30th-celebration-ex-box-greninja-ex) — 55.00€
+- **Psydeck** — [30th Celebration Ultra-Premium Collection Day](https://psydeck.com/products/30th-celebration-ultra-premium-collection-day) — 375.00€
+- **Psydeck** — [30th Celebration Ultra-Premium Collection Night](https://psydeck.com/products/30th-celebration-ultra-premium-collection-night) — 409.90€
 - **Psydeck** — [30th Celebration ex Tin Greninja ex](https://psydeck.com/products/30th-celebration-ex-tin-greninja-ex) — 49.80€
 - **Psydeck** — [30th Celebration ex Tin Sylveon ex](https://psydeck.com/products/30th-celebration-ex-tin-sylveon-ex) — 49.80€
 - **SenhorGato** — [Pokémon TCG - 30th Anniversary Ditto Premium Collection - Inglês](https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-ditto-premium-collection) — 90.00€
@@ -227,6 +229,7 @@
 - **TemplarsArena** — [30th Celebration Poster Collection](https://templarsarena.com/products/30th-celebration-poster-collection) — 40.00€
 - **TemplarsArena** — [30th Celebration: Greninja ex Box](https://templarsarena.com/products/30th-celebration-greninja-ex-box) — 39.90€
 - **TemplarsArena** — [30th Celebration: Sylveon ex Box](https://templarsarena.com/products/30th-celebration-sylveon-ex-box) — 39.90€
+- **TemplarsArena** — [Pokémon: 30th Celebration Ditto Premium Collection (English)](https://templarsarena.com/products/pokemon-30th-ditto-premium-collection-english) — 89.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration Espeon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck) — 29.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration booster](https://templarsarena.com/products/pokemon-30th-celebration-booster) — 9.90€
 - **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
