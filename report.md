@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-20 14:45 UTC
+# Estado do monitor — 2026-12-20 18:54 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -7,7 +7,7 @@
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 12 | 10 |  |
-| [Brokards](https://brokards.com) | shopify | 11 | 6 |  |
+| [Brokards](https://brokards.com) | shopify | 12 | 6 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [CentroXogo](https://centroxogo.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
@@ -21,7 +21,7 @@
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
 | [Gatorcards](https://gatorcards.pt) | shopify | 9 | 2 |  |
-| [Geekhaven](https://geekhaven.pt) | shopify | 12 | 5 |  |
+| [Geekhaven](https://geekhaven.pt) | shopify | 11 | 5 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
 | [God of Cards](https://godofcards.com) | shopify | 2 | 2 |  |
@@ -38,14 +38,14 @@
 | [Miniversos](https://miniversos.pt) | shopify | 0 | 0 |  |
 | [MyPopMania](https://mypopmania.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [MysticMirage](https://mysticmirage.shop) | html:/search?q={q} | 2 | 0 |  |
-| [OhliCards](https://ohlicards.pt) | woo | 0 | 0 | ConnectTimeout: HTTPSConnectionPool(host='ohlicards.pt', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?search=30th+celebration&per_page=50 (Caused by ConnectTimeoutError(<HTT |
+| [OhliCards](https://ohlicards.pt) | woo | 7 | 3 |  |
 | [OPortoGG](https://oportogg.com) | shopify | 7 | 2 |  |
 | [Packpoint](https://packpoint.pt) | shopify | 0 | 0 |  |
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 2 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
-| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 43 | 40 |  |
-| [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
+| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 40 |  |
+| [Pokelotas](https://pokelotas.com) | shopify | 12 | 4 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 10 | 9 |  |
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
@@ -56,12 +56,12 @@
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
 | [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
-| [TemplarsArena](https://templarsarena.com) | shopify | 11 | 9 |  |
+| [TemplarsArena](https://templarsarena.com) | shopify | 11 | 8 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 |  |
 | [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
-| [UntradableStore](https://untradablestore.com) | shopify | 10 | 1 |  |
+| [UntradableStore](https://untradablestore.com) | shopify | 11 | 1 |  |
 | [VenturaCardGames](https://venturacardgames.com) | shopify | 5 | 5 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
 | [WeatherlightGames](https://weatherlightgames.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -202,6 +202,7 @@
 - **PokeboxStore** — [Turtwig - Bandai Figures 30th Anniversary Series 3](https://pokeboxstore.pt/produto/turtwig-bandai-figures-30th-anniversary-series-3/)
 - **PokeboxStore** — [Umbreon Glitter Battle Figura - 30th Anniversary (7,50 cm)](https://pokeboxstore.pt/produto/umbreon-glitter-battle-figure-30th-anniversary-750-cm/)
 - **Pokelotas** — [30th Celebration Simplified Chinese Booster Box](https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box) — 96.99€
+- **Pokelotas** — [30th Celebration Simplified Chinese Greninja ex Card Showcase Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia) — 27.99€
 - **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
 - **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
 - **Psydeck** — [30th Celebration Booster Bundle](https://psydeck.com/products/30th-celebration-booster-bundle) — 69.90€
@@ -231,7 +232,6 @@
 - **TemplarsArena** — [30th Celebration: Sylveon ex Box](https://templarsarena.com/products/30th-celebration-sylveon-ex-box) — 39.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration Ditto Premium Collection (English)](https://templarsarena.com/products/pokemon-30th-ditto-premium-collection-english) — 89.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration Espeon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck) — 29.90€
-- **TemplarsArena** — [Pokémon: 30th Celebration booster](https://templarsarena.com/products/pokemon-30th-celebration-booster) — 9.90€
 - **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
 - **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
 - **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
