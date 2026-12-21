@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-21 17:16 UTC
+# Estado do monitor — 2026-12-21 23:40 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -7,20 +7,20 @@
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 12 | 10 |  |
-| [Brokards](https://brokards.com) | shopify | 11 | 4 |  |
+| [Brokards](https://brokards.com) | shopify | 12 | 4 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [CentroXogo](https://centroxogo.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [Charbinder](https://charbinder.com) | shopify | 1 | 1 |  |
 | [Colecionar](https://colecionar.pt) | error | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
-| [Conbini](https://conbini.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
+| [Conbini](https://conbini.pt) | html:/?s={q}&post_type=product | 5 | 0 |  |
 | [Continente](https://continente.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Diver](https://diver.pt) | presta | 9 | 8 |  |
 | [DrawPhase](https://drawphase.pt) | shopify | 6 | 6 |  |
 | [Drawstep](https://drawstep.com) | shopify | 4 | 2 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
-| [Gatorcards](https://gatorcards.pt) | shopify | 10 | 2 |  |
+| [Gatorcards](https://gatorcards.pt) | shopify | 9 | 2 |  |
 | [Geekhaven](https://geekhaven.pt) | shopify | 11 | 4 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
@@ -61,7 +61,7 @@
 | [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
-| [UntradableStore](https://untradablestore.com) | shopify | 11 | 1 |  |
+| [UntradableStore](https://untradablestore.com) | shopify | 10 | 0 |  |
 | [VenturaCardGames](https://venturacardgames.com) | shopify | 5 | 5 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
 | [WeatherlightGames](https://weatherlightgames.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -231,7 +231,6 @@
 - **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
 - **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
 - **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
-- **UntradableStore** — [Pokémon 30th Celebration - Greninja ex Tin](https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin) — 40.00€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Elite Trainer Box English](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box-english) — 149.90€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Exeggutor](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en-exeggutor) — 29.90€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Lucario](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en) — 29.90€

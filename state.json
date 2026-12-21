@@ -456,6 +456,14 @@
    "title": "Pokémon 30th Celebration Ex Box Greninja",
    "url": "https://brokards.com/products/pokemon-30th-celebration-ex-box-greninja"
   },
+  "https://brokards.com/products/pokemon-30th-celebration-ex-box-sylveon": {
+   "available": false,
+   "domain": "brokards.com",
+   "price": "38.00",
+   "store": "Brokards",
+   "title": "Pokémon 30th Celebration Ex Box Sylveon",
+   "url": "https://brokards.com/products/pokemon-30th-celebration-ex-box-sylveon"
+  },
   "https://brokards.com/products/pokemon-30th-celebration-figure-collection-mewtwo": {
    "available": false,
    "domain": "brokards.com",
@@ -511,6 +519,46 @@
    "store": "Charbinder",
    "title": "Pokémon TCG 30th Anniversary First Partner Card Set Vol. 1 (CN)",
    "url": "https://charbinder.com/products/pokemon-tcg-30th-anniversary-first-partner-card-set-vol-1-cn"
+  },
+  "https://conbini.pt/product/38073-pokemon-tcg-30th-celebration-umbreon-ex-battle-deck-english-38073": {
+   "available": null,
+   "domain": "conbini.pt",
+   "price": null,
+   "store": "Conbini",
+   "title": "Pokémon TCG - 30th Celebration Umbreon ex Battle Deck - English",
+   "url": "https://conbini.pt/product/38073-pokemon-tcg-30th-celebration-umbreon-ex-battle-deck-english-38073"
+  },
+  "https://conbini.pt/product/38496-pokemon-tcg-30th-celebration-mew-figure-collection-english-38496": {
+   "available": null,
+   "domain": "conbini.pt",
+   "price": null,
+   "store": "Conbini",
+   "title": "Pokémon TCG - 30th Celebration Mew Figure Collection - English",
+   "url": "https://conbini.pt/product/38496-pokemon-tcg-30th-celebration-mew-figure-collection-english-38496"
+  },
+  "https://conbini.pt/product/38497-pokemon-tcg-30th-celebration-mewtwo-figure-collection-english-38497": {
+   "available": null,
+   "domain": "conbini.pt",
+   "price": null,
+   "store": "Conbini",
+   "title": "Pokémon TCG - 30th Celebration Mewtwo Figure Collection - English",
+   "url": "https://conbini.pt/product/38497-pokemon-tcg-30th-celebration-mewtwo-figure-collection-english-38497"
+  },
+  "https://conbini.pt/product/39491-pokemon-tcg-30th-celebration-poster-collection-english-196214147218": {
+   "available": null,
+   "domain": "conbini.pt",
+   "price": null,
+   "store": "Conbini",
+   "title": "Pokémon TCG - 30th Celebration Poster Collection - English",
+   "url": "https://conbini.pt/product/39491-pokemon-tcg-30th-celebration-poster-collection-english-196214147218"
+  },
+  "https://conbini.pt/product/39791-pokemon-tcg-30th-celebration-3-pack-tech-sticker-collection-english-1-blister-aleatorio-196214144965": {
+   "available": null,
+   "domain": "conbini.pt",
+   "price": null,
+   "store": "Conbini",
+   "title": "Pokémon TCG - 30th Celebration 3-Pack Tech Sticker Collection English - 1 Blister Aleatório",
+   "url": "https://conbini.pt/product/39791-pokemon-tcg-30th-celebration-3-pack-tech-sticker-collection-english-1-blister-aleatorio-196214144965"
   },
   "https://diver.pt/pt/pkm-boosters/105984-pkm-30th-celebration-tech-sticker-collection.html": {
    "available": true,
@@ -680,14 +728,6 @@
    "title": "30th Celebration Ditto Premium Collection",
    "url": "https://gatorcards.pt/products/30th-celebration-ditto-premium-collection"
   },
-  "https://gatorcards.pt/products/30th-celebration-etb": {
-   "available": false,
-   "domain": "gatorcards.pt",
-   "price": "90.00",
-   "store": "Gatorcards",
-   "title": "30th Celebration ETB",
-   "url": "https://gatorcards.pt/products/30th-celebration-etb"
-  },
   "https://gatorcards.pt/products/30th-celebration-ex-box-greninja": {
    "available": false,
    "domain": "gatorcards.pt",
@@ -744,6 +784,14 @@
    "title": "30th Celebration Sylveon Ex Tin",
    "url": "https://gatorcards.pt/products/30th-celebration-sylveon-ex-tin"
   },
+  "https://geekhaven.pt/products/pokemon-30th-celebration-2-pack-blister": {
+   "available": false,
+   "domain": "geekhaven.pt",
+   "price": "18.00",
+   "store": "Geekhaven",
+   "title": "Pokémon 30th Celebration 2 Pack Blister",
+   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-2-pack-blister"
+  },
   "https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle": {
    "available": true,
    "domain": "geekhaven.pt",
@@ -751,14 +799,6 @@
    "store": "Geekhaven",
    "title": "Pokémon 30th Celebration Booster Bundle",
    "url": "https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle"
-  },
-  "https://geekhaven.pt/products/pokemon-30th-celebration-ditto-premium-collection": {
-   "available": false,
-   "domain": "geekhaven.pt",
-   "price": "80.00",
-   "store": "Geekhaven",
-   "title": "Pokémon 30th Celebration Ditto Premium Collection",
-   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-ditto-premium-collection"
   },
   "https://geekhaven.pt/products/pokemon-30th-celebration-elite-trainer-box": {
    "available": false,
@@ -2472,14 +2512,6 @@
    "title": "Pokémon 30th Celebration - Elite Trainer Box",
    "url": "https://untradablestore.com/products/30th-celebration-elite-trainer-box"
   },
-  "https://untradablestore.com/products/pokemon-30th-celebration-2-pack-blister": {
-   "available": false,
-   "domain": "untradablestore.com",
-   "price": "20.00",
-   "store": "UntradableStore",
-   "title": "Pokémon 30th Celebration - 2-Pack Blister",
-   "url": "https://untradablestore.com/products/pokemon-30th-celebration-2-pack-blister"
-  },
   "https://untradablestore.com/products/pokemon-30th-celebration-booster-bundle": {
    "available": false,
    "domain": "untradablestore.com",
@@ -2503,14 +2535,6 @@
    "store": "UntradableStore",
    "title": "Pokémon 30th Celebration - Greninja ex Box",
    "url": "https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-box"
-  },
-  "https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin": {
-   "available": true,
-   "domain": "untradablestore.com",
-   "price": "40.00",
-   "store": "UntradableStore",
-   "title": "Pokémon 30th Celebration - Greninja ex Tin",
-   "url": "https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin"
   },
   "https://untradablestore.com/products/pokemon-30th-celebration-mini-tin": {
    "available": false,
@@ -2543,6 +2567,14 @@
    "store": "UntradableStore",
    "title": "Pokémon 30th Celebration - Sylveon ex Box",
    "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-box"
+  },
+  "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
+   "available": false,
+   "domain": "untradablestore.com",
+   "price": "32.00",
+   "store": "UntradableStore",
+   "title": "Pokémon 30th Celebration - Tech Sticker Collection (Alolan Exeggutor)",
+   "url": "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-alolan-exeggutor"
   },
   "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-lucario": {
    "available": false,
@@ -2665,7 +2697,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-21 17:16 UTC",
+ "last_run": "2026-12-21 23:40 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
