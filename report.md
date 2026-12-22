@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-21 23:40 UTC
+# Estado do monitor — 2026-12-22 04:16 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [Drawstep](https://drawstep.com) | shopify | 4 | 2 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
-| [Gatorcards](https://gatorcards.pt) | shopify | 9 | 2 |  |
+| [Gatorcards](https://gatorcards.pt) | shopify | 10 | 2 |  |
 | [Geekhaven](https://geekhaven.pt) | shopify | 11 | 4 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
@@ -199,10 +199,10 @@
 - **Pokelotas** — [30th Celebration Simplified Chinese Booster Box](https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box) — 96.99€
 - **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
 - **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
-- **Psydeck** — [30th Celebration 2-Pack Blister Eevee](https://psydeck.com/products/30th-celebration-2-pack-blister-eevee) — 28.00€
 - **Psydeck** — [30th Celebration Booster Bundle](https://psydeck.com/products/30th-celebration-booster-bundle) — 69.90€
 - **Psydeck** — [30th Celebration Ditto Premium Collection](https://psydeck.com/products/30th-celebration-ditto-premium-collection) — 84.90€
 - **Psydeck** — [30th Celebration Elite Trainer Box](https://psydeck.com/products/30th-celebration-elite-trainer-box) — 114.90€
+- **Psydeck** — [30th Celebration Mewtwo Figure Collection](https://psydeck.com/products/30th-celebration-mewtwo-figure-collection-copy) — 65.90€
 - **Psydeck** — [30th Celebration Mini Tin Night](https://psydeck.com/products/30th-celebration-mini-tin-night) — 26.00€
 - **Psydeck** — [30th Celebration Poster Collection](https://psydeck.com/products/30th-celebration-poster-collection-2) — 35.00€
 - **Psydeck** — [30th Celebration Ultra-Premium Collection Day](https://psydeck.com/products/30th-celebration-ultra-premium-collection-day) — 375.00€
