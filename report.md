@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-22 04:16 UTC
+# Estado do monitor — 2026-12-22 11:49 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@
 | [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
 | [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 40 |  |
-| [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
+| [Pokelotas](https://pokelotas.com) | shopify | 12 | 4 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 11 | 10 |  |
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
@@ -61,7 +61,7 @@
 | [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
-| [UntradableStore](https://untradablestore.com) | shopify | 10 | 0 |  |
+| [UntradableStore](https://untradablestore.com) | shopify | 11 | 2 |  |
 | [VenturaCardGames](https://venturacardgames.com) | shopify | 5 | 5 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
 | [WeatherlightGames](https://weatherlightgames.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -197,6 +197,7 @@
 - **PokeboxStore** — [Turtwig - Bandai Figures 30th Anniversary Series 3](https://pokeboxstore.pt/produto/turtwig-bandai-figures-30th-anniversary-series-3/)
 - **PokeboxStore** — [Umbreon Glitter Battle Figura - 30th Anniversary (7,50 cm)](https://pokeboxstore.pt/produto/umbreon-glitter-battle-figure-30th-anniversary-750-cm/)
 - **Pokelotas** — [30th Celebration Simplified Chinese Booster Box](https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box) — 96.99€
+- **Pokelotas** — [30th Celebration Simplified Chinese Greninja ex Card Showcase Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia) — 27.99€
 - **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
 - **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
 - **Psydeck** — [30th Celebration Booster Bundle](https://psydeck.com/products/30th-celebration-booster-bundle) — 69.90€
@@ -231,6 +232,8 @@
 - **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
 - **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
 - **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
+- **UntradableStore** — [Pokémon 30th Celebration - Greninja ex Tin](https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin) — 40.00€
+- **UntradableStore** — [Pokémon 30th Celebration - Sylveon ex Tin](https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin) — 40.00€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Elite Trainer Box English](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box-english) — 149.90€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Exeggutor](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en-exeggutor) — 29.90€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Lucario](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en) — 29.90€

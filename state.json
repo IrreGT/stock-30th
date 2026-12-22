@@ -792,14 +792,6 @@
    "title": "30th Celebration Sylveon Ex Tin",
    "url": "https://gatorcards.pt/products/30th-celebration-sylveon-ex-tin"
   },
-  "https://geekhaven.pt/products/pokemon-30th-celebration-2-pack-blister": {
-   "available": false,
-   "domain": "geekhaven.pt",
-   "price": "18.00",
-   "store": "Geekhaven",
-   "title": "Pokémon 30th Celebration 2 Pack Blister",
-   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-2-pack-blister"
-  },
   "https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle": {
    "available": true,
    "domain": "geekhaven.pt",
@@ -807,6 +799,14 @@
    "store": "Geekhaven",
    "title": "Pokémon 30th Celebration Booster Bundle",
    "url": "https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle"
+  },
+  "https://geekhaven.pt/products/pokemon-30th-celebration-ditto-premium-collection": {
+   "available": false,
+   "domain": "geekhaven.pt",
+   "price": "80.00",
+   "store": "Geekhaven",
+   "title": "Pokémon 30th Celebration Ditto Premium Collection",
+   "url": "https://geekhaven.pt/products/pokemon-30th-celebration-ditto-premium-collection"
   },
   "https://geekhaven.pt/products/pokemon-30th-celebration-elite-trainer-box": {
    "available": false,
@@ -1992,6 +1992,14 @@
    "title": "30th Celebration Simplified Chinese Booster Box",
    "url": "https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box"
   },
+  "https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia": {
+   "available": true,
+   "domain": "pokelotas.com",
+   "price": "27.99",
+   "store": "Pokelotas",
+   "title": "30th Celebration Simplified Chinese Greninja ex Card Showcase Set",
+   "url": "https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia"
+  },
   "https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set": {
    "available": true,
    "domain": "pokelotas.com",
@@ -2384,6 +2392,14 @@
    "title": "30th Celebration - Mini Tin (Night)",
    "url": "https://totobayshop.com/products/30th-celebration-mini-tin-copy-1"
   },
+  "https://totobayshop.com/products/30th-celebration-tech-sticker-eggxecutor": {
+   "available": false,
+   "domain": "totobayshop.com",
+   "price": "35.99",
+   "store": "Totobayshop",
+   "title": "30th Celebration - Tech Sticker Exeggutor",
+   "url": "https://totobayshop.com/products/30th-celebration-tech-sticker-eggxecutor"
+  },
   "https://totobayshop.com/products/30th-celebration-tin-sylveon": {
    "available": false,
    "domain": "totobayshop.com",
@@ -2391,14 +2407,6 @@
    "store": "Totobayshop",
    "title": "30th Celebration ex Tin - Sylveon",
    "url": "https://totobayshop.com/products/30th-celebration-tin-sylveon"
-  },
-  "https://totobayshop.com/products/ascended-heroes-booster-bundle": {
-   "available": false,
-   "domain": "totobayshop.com",
-   "price": "74.99",
-   "store": "Totobayshop",
-   "title": "30th Celebration - Booster Bundle",
-   "url": "https://totobayshop.com/products/ascended-heroes-booster-bundle"
   },
   "https://triplacegames.com/pkm-30th-celebration-ditto-premium-collection-en": {
    "available": null,
@@ -2544,6 +2552,14 @@
    "title": "Pokémon 30th Celebration - Greninja ex Box",
    "url": "https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-box"
   },
+  "https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin": {
+   "available": true,
+   "domain": "untradablestore.com",
+   "price": "40.00",
+   "store": "UntradableStore",
+   "title": "Pokémon 30th Celebration - Greninja ex Tin",
+   "url": "https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin"
+  },
   "https://untradablestore.com/products/pokemon-30th-celebration-mini-tin": {
    "available": false,
    "domain": "untradablestore.com",
@@ -2576,13 +2592,13 @@
    "title": "Pokémon 30th Celebration - Sylveon ex Box",
    "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-box"
   },
-  "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
-   "available": false,
+  "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin": {
+   "available": true,
    "domain": "untradablestore.com",
-   "price": "32.00",
+   "price": "40.00",
    "store": "UntradableStore",
-   "title": "Pokémon 30th Celebration - Tech Sticker Collection (Alolan Exeggutor)",
-   "url": "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-alolan-exeggutor"
+   "title": "Pokémon 30th Celebration - Sylveon ex Tin",
+   "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin"
   },
   "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-lucario": {
    "available": false,
@@ -2705,7 +2721,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-22 04:16 UTC",
+ "last_run": "2026-12-22 11:49 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
