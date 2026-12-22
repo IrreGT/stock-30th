@@ -1984,14 +1984,6 @@
    "title": "30th Celebration Poster Collection",
    "url": "https://pokelotas.com/products/30th-celebration-poster-collection"
   },
-  "https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box": {
-   "available": true,
-   "domain": "pokelotas.com",
-   "price": "96.99",
-   "store": "Pokelotas",
-   "title": "30th Celebration Simplified Chinese Booster Box",
-   "url": "https://pokelotas.com/products/30th-celebration-simplified-chinese-booster-box"
-  },
   "https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia": {
    "available": true,
    "domain": "pokelotas.com",
@@ -2049,7 +2041,7 @@
    "url": "https://psydeck.com/products/30th-celebration-booster-bundle"
   },
   "https://psydeck.com/products/30th-celebration-ditto-premium-collection": {
-   "available": true,
+   "available": false,
    "domain": "psydeck.com",
    "price": "84.90",
    "store": "Psydeck",
@@ -2115,7 +2107,7 @@
   "https://psydeck.com/products/30th-celebration-ultra-premium-collection-night": {
    "available": true,
    "domain": "psydeck.com",
-   "price": "409.90",
+   "price": "395.00",
    "store": "Psydeck",
    "title": "30th Celebration Ultra-Premium Collection Night",
    "url": "https://psydeck.com/products/30th-celebration-ultra-premium-collection-night"
@@ -2289,7 +2281,7 @@
    "url": "https://templarsarena.com/products/30th-celebration-poster-collection"
   },
   "https://templarsarena.com/products/30th-celebration-sylveon-ex-box": {
-   "available": true,
+   "available": false,
    "domain": "templarsarena.com",
    "price": "39.90",
    "store": "TemplarsArena",
@@ -2297,7 +2289,7 @@
    "url": "https://templarsarena.com/products/30th-celebration-sylveon-ex-box"
   },
   "https://templarsarena.com/products/pokemon-30th-celebration-booster": {
-   "available": true,
+   "available": false,
    "domain": "templarsarena.com",
    "price": "9.90",
    "store": "TemplarsArena",
@@ -2592,14 +2584,6 @@
    "title": "Pokémon 30th Celebration - Sylveon ex Box",
    "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-box"
   },
-  "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin": {
-   "available": true,
-   "domain": "untradablestore.com",
-   "price": "40.00",
-   "store": "UntradableStore",
-   "title": "Pokémon 30th Celebration - Sylveon ex Tin",
-   "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin"
-  },
   "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-lucario": {
    "available": false,
    "domain": "untradablestore.com",
@@ -2713,7 +2697,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-mini-tin-aleatorio/"
   },
   "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/": {
-   "available": true,
+   "available": false,
    "domain": "ohlicards.pt",
    "price": "34.99",
    "store": "OhliCards",
@@ -2721,7 +2705,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-22 11:49 UTC",
+ "last_run": "2026-12-22 18:22 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
