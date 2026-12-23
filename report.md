@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-22 23:27 UTC
+# Estado do monitor — 2026-12-23 03:33 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -6,8 +6,8 @@
 | [AJogar](https://ajogar.com) | shopify | 13 | 1 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
-| [Biridama](https://biridama.pt) | shopify | 12 | 10 |  |
-| [Brokards](https://brokards.com) | shopify | 14 | 4 |  |
+| [Biridama](https://biridama.pt) | shopify | 13 | 10 |  |
+| [Brokards](https://brokards.com) | shopify | 12 | 4 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [CentroXogo](https://centroxogo.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
@@ -21,7 +21,7 @@
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
 | [Gatorcards](https://gatorcards.pt) | shopify | 10 | 2 |  |
-| [Geekhaven](https://geekhaven.pt) | shopify | 12 | 4 |  |
+| [Geekhaven](https://geekhaven.pt) | shopify | 12 | 3 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
 | [God of Cards](https://godofcards.com) | shopify | 2 | 2 |  |
@@ -47,7 +47,7 @@
 | [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 40 |  |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
-| [Psydeck](https://psydeck.com) | shopify | 12 | 10 |  |
+| [Psydeck](https://psydeck.com) | shopify | 11 | 10 |  |
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
 | [RorizLair](https://rorizlair.com) | html:/search?q={q} | 0 | 0 |  |
 | [Rota151](https://rota151.pt) | woo | 0 | 0 |  |
@@ -107,7 +107,6 @@
 - **Drawstep** — [PKM - 30th Celebration Mini Tin (Arte Aleatória)](https://drawstep.com/products/pkm-30th-celebration-mini-tin-arte-aleatoria) — 20.00€
 - **Gatorcards** — [30th Celebration Booster Bundle](https://gatorcards.pt/products/30th-celebration-booster-bundle) — 66.60€
 - **Gatorcards** — [30th Celebration Mewtwo Figure Collection](https://gatorcards.pt/products/30th-celebration-mewtwo-figure-collection) — 54.00€
-- **Geekhaven** — [Pokémon 30th Celebration Booster Bundle](https://geekhaven.pt/products/pokemon-30th-celebration-booster-bundle) — 52.00€
 - **Geekhaven** — [Pokémon 30th Celebration Mini Tin Day](https://geekhaven.pt/products/pokemon-30th-celebration-mini-tin) — 18.00€
 - **Geekhaven** — [Pokémon 30th Celebration Mini Tin Night](https://geekhaven.pt/products/pokemon-30th-celebration-mini-tin-night) — 18.00€
 - **Geekhaven** — [Pokémon 30th Celebration Poster Collection](https://geekhaven.pt/products/pokemon-30th-celebration-poster-collection) — 30.00€
@@ -197,8 +196,8 @@
 - **Pokelotas** — [30th Celebration Simplified Chinese Greninja ex Card Showcase Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-sylveon-ex-card-showcase-set-copia) — 27.99€
 - **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
 - **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
-- **Psydeck** — [30th Celebration 2-Pack Blister Eevee](https://psydeck.com/products/30th-celebration-2-pack-blister-eevee) — 28.00€
 - **Psydeck** — [30th Celebration Booster Bundle](https://psydeck.com/products/30th-celebration-booster-bundle) — 69.90€
+- **Psydeck** — [30th Celebration Ditto Premium Collection](https://psydeck.com/products/30th-celebration-ditto-premium-collection) — 84.90€
 - **Psydeck** — [30th Celebration Elite Trainer Box](https://psydeck.com/products/30th-celebration-elite-trainer-box) — 114.90€
 - **Psydeck** — [30th Celebration Mewtwo Figure Collection](https://psydeck.com/products/30th-celebration-mewtwo-figure-collection-copy) — 65.90€
 - **Psydeck** — [30th Celebration Mini Tin Night](https://psydeck.com/products/30th-celebration-mini-tin-night) — 26.00€
