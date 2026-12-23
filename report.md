@@ -1,9 +1,9 @@
-# Estado do monitor — 2026-12-23 17:46 UTC
+# Estado do monitor — 2026-12-23 22:17 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
-| [AJogar](https://ajogar.com) | shopify | 14 | 2 |  |
+| [AJogar](https://ajogar.com) | shopify | 14 | 1 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 13 | 10 |  |
@@ -33,7 +33,7 @@
 | [LotusValley](https://lotusvalley.pt) | woo | 0 | 0 |  |
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
-| [MasterPacks](https://masterpacks.pt) | html:/search?q={q} | 0 | 0 |  |
+| [MasterPacks](https://masterpacks.pt) | error | 0 | 0 |  |
 | [MercadiaGames](https://mercadiagames.pt) | woo | 18 | 18 |  |
 | [Miniversos](https://miniversos.pt) | shopify | 0 | 0 |  |
 | [MyPopMania](https://mypopmania.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
@@ -44,7 +44,7 @@
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
-| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 0 | 0 | ReadTimeout: HTTPSConnectionPool(host='pokeboxstore.pt', port=443): Read timed out. (read timeout=20) |
+| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 41 |  |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 11 | 10 |  |
@@ -70,7 +70,6 @@
 ## Produtos com stock agora
 
 - **AJogar** — [Pokemon 30th Anniversary Booster Pack of 6 Cards, Japanese](https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese) — 9.50€
-- **AJogar** — [Pokemon 30th Celebration Elite Trainer Box, English Edition](https://ajogar.com/products/pkm-30-etb) — 119.70€
 - **AnixWays** — [30th Celebration Poster Collection](https://anixways.com/product/30th-celebration-poster-collection/) — 44.90€
 - **AnixWays** — [30th Celebration: Espeon EX Battle Deck](https://anixways.com/product/30th-celebration-espeon-ex-battle-deck/) — 40.00€
 - **AnixWays** — [30th Celebration: Mew Figure Collection](https://anixways.com/product/30th-celebration-mew-figure-collection/) — 90.00€
@@ -168,6 +167,7 @@
 - **PokeboxStore** — [30th Celebration First Partners Card Set - Paldea (Japanese)](https://pokeboxstore.pt/produto/30th-celebration-first-partners-card-set-paldea-japanese/)
 - **PokeboxStore** — [30th Celebration First Partners Card Set - Sinnoh (Japanese)](https://pokeboxstore.pt/produto/30th-celebration-first-partners-card-set-sinnoh-japanese/)
 - **PokeboxStore** — [30th Celebration First Partners Card Set - Unova (Japanese)](https://pokeboxstore.pt/produto/30th-celebration-first-partners-card-set-unova-japanese/)
+- **PokeboxStore** — [30th Celebration Greninja ex Tin](https://pokeboxstore.pt/produto/30th-celebration-greninja-ex-tin/)
 - **PokeboxStore** — [30th Celebration: "Umbreon" Moeda - 3 cm](https://pokeboxstore.pt/produto/30th-celebration-umbreon-moeda-3-cm/)
 - **PokeboxStore** — [Booster Box - 30th Anniversary Celebration (Chinês)](https://pokeboxstore.pt/produto/booster-box-30th-anniversary-celebration-chines/)
 - **PokeboxStore** — [Booster Pack - 30th Anniversary Celebration](https://pokeboxstore.pt/produto/booster-pack-30th-anniversary-celebration/)

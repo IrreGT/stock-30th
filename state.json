@@ -41,7 +41,7 @@
    "url": "https://ajogar.com/products/pkm-30-ditto"
   },
   "https://ajogar.com/products/pkm-30-etb": {
-   "available": true,
+   "available": false,
    "domain": "ajogar.com",
    "price": "119.70",
    "store": "AJogar",
@@ -1696,6 +1696,14 @@
    "title": "30th Celebration First Partners Card Set - Unova (Japanese)",
    "url": "https://pokeboxstore.pt/produto/30th-celebration-first-partners-card-set-unova-japanese/"
   },
+  "https://pokeboxstore.pt/produto/30th-celebration-greninja-ex-tin/": {
+   "available": true,
+   "domain": "pokeboxstore.pt",
+   "price": null,
+   "store": "PokeboxStore",
+   "title": "30th Celebration Greninja ex Tin",
+   "url": "https://pokeboxstore.pt/produto/30th-celebration-greninja-ex-tin/"
+  },
   "https://pokeboxstore.pt/produto/30th-celebration-umbreon-moeda-3-cm/": {
    "available": true,
    "domain": "pokeboxstore.pt",
@@ -1727,14 +1735,6 @@
    "store": "PokeboxStore",
    "title": "Booster Pack - 30th Anniversary Celebration",
    "url": "https://pokeboxstore.pt/produto/booster-pack-30th-anniversary-celebration/"
-  },
-  "https://pokeboxstore.pt/produto/celebration-pikachu-bandai-figures-30th-anniversary-complete-set-series-1/": {
-   "available": null,
-   "domain": "pokeboxstore.pt",
-   "price": null,
-   "store": "PokeboxStore",
-   "title": "Celebration Pikachu: Bandai Figures 30th Anniversary Complete Set Series 1",
-   "url": "https://pokeboxstore.pt/produto/celebration-pikachu-bandai-figures-30th-anniversary-complete-set-series-1/"
   },
   "https://pokeboxstore.pt/produto/charizard-30th-celebration-collectible-figure-chines/": {
    "available": true,
@@ -2681,7 +2681,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-23 17:46 UTC",
+ "last_run": "2026-12-23 22:17 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
@@ -2715,7 +2715,7 @@
   "lotusvalley.pt": "woo",
   "manatcg.com": "shopify",
   "manavault.pt": "shopify",
-  "masterpacks.pt": "html:/search?q={q}",
+  "masterpacks.pt": "error",
   "mercadiagames.pt": "woo",
   "miniversos.pt": "shopify",
   "mypopmania.pt": "html:/?s={q}&post_type=product",
