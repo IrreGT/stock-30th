@@ -1,9 +1,9 @@
-# Estado do monitor — 2026-12-23 10:53 UTC
+# Estado do monitor — 2026-12-23 17:46 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
-| [AJogar](https://ajogar.com) | shopify | 13 | 1 |  |
+| [AJogar](https://ajogar.com) | shopify | 14 | 2 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 13 | 10 |  |
@@ -13,7 +13,7 @@
 | [CentroXogo](https://centroxogo.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [Charbinder](https://charbinder.com) | shopify | 1 | 1 |  |
 | [Colecionar](https://colecionar.pt) | error | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
-| [Conbini](https://conbini.pt) | html:/?s={q}&post_type=product | 5 | 0 |  |
+| [Conbini](https://conbini.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [Continente](https://continente.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Diver](https://diver.pt) | presta | 9 | 8 |  |
 | [DrawPhase](https://drawphase.pt) | shopify | 6 | 6 |  |
@@ -44,7 +44,7 @@
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
-| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 40 |  |
+| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 0 | 0 | ReadTimeout: HTTPSConnectionPool(host='pokeboxstore.pt', port=443): Read timed out. (read timeout=20) |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 11 | 10 |  |
@@ -61,7 +61,7 @@
 | [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
-| [UntradableStore](https://untradablestore.com) | shopify | 11 | 2 |  |
+| [UntradableStore](https://untradablestore.com) | shopify | 10 | 1 |  |
 | [VenturaCardGames](https://venturacardgames.com) | shopify | 5 | 5 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
 | [WeatherlightGames](https://weatherlightgames.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -70,6 +70,7 @@
 ## Produtos com stock agora
 
 - **AJogar** — [Pokemon 30th Anniversary Booster Pack of 6 Cards, Japanese](https://ajogar.com/products/pokemon-30th-anniversary-booster-pack-of-6-cards-japanese) — 9.50€
+- **AJogar** — [Pokemon 30th Celebration Elite Trainer Box, English Edition](https://ajogar.com/products/pkm-30-etb) — 119.70€
 - **AnixWays** — [30th Celebration Poster Collection](https://anixways.com/product/30th-celebration-poster-collection/) — 44.90€
 - **AnixWays** — [30th Celebration: Espeon EX Battle Deck](https://anixways.com/product/30th-celebration-espeon-ex-battle-deck/) — 40.00€
 - **AnixWays** — [30th Celebration: Mew Figure Collection](https://anixways.com/product/30th-celebration-mew-figure-collection/) — 90.00€
@@ -89,7 +90,7 @@
 - **Brokards** — [Pokémon 30th Celebration Mini Tin Night](https://brokards.com/products/pokemon-30th-celebration-mini-tin-night) — 18.00€
 - **Brokards** — [Pokémon 30th Celebration Poster Collection](https://brokards.com/products/pokemon-30th-celebration-poster-collection) — 30.00€
 - **Charbinder** — [Pokémon TCG 30th Anniversary First Partner Card Set Vol. 1 (CN)](https://charbinder.com/products/pokemon-tcg-30th-anniversary-first-partner-card-set-vol-1-cn) — 17.90€
-- **Diver** — [PKM 30th Celebration Booster Bundle](https://diver.pt/pt/pkm-boosters/105986-pkm-30th-celebration-booster-bundle.html) — 69,99 €€
+- **Diver** — [PKM 30th Celebration Booster Bundle](https://diver.pt/pt/pkm-boosters/105986-pkm-30th-celebration-booster-bundle.html) — 64,99 €€
 - **Diver** — [PKM 30th Celebration Mini Tin](https://diver.pt/pt/pkm-tins/105981-pkm-30th-celebration-mini-tins.html) — 24,99 €€
 - **Diver** — [PKM 30th Celebration Tech Sticker Collection](https://diver.pt/pt/pkm-boosters/105984-pkm-30th-celebration-tech-sticker-collection.html) — 29,99 €€
 - **Diver** — [PKM 30th Celebration: Battle Deck EN](https://diver.pt/pt/pkm-special-editions/106281-pkm-30th-celebration-battle-deck-en.html) — 47,99 €€
@@ -229,7 +230,6 @@
 - **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
 - **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
 - **UntradableStore** — [Pokémon 30th Celebration - Greninja ex Tin](https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin) — 40.00€
-- **UntradableStore** — [Pokémon 30th Celebration - Sylveon ex Tin](https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin) — 40.00€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Elite Trainer Box English](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box-english) — 149.90€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Exeggutor](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en-exeggutor) — 29.90€
 - **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Lucario](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en) — 29.90€
