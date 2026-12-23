@@ -2608,6 +2608,14 @@
    "title": "Pokémon 30th Celebration - Sylveon ex Box",
    "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-box"
   },
+  "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin": {
+   "available": true,
+   "domain": "untradablestore.com",
+   "price": "40.00",
+   "store": "UntradableStore",
+   "title": "Pokémon 30th Celebration - Sylveon ex Tin",
+   "url": "https://untradablestore.com/products/pokemon-30th-celebration-sylveon-ex-tin"
+  },
   "https://untradablestore.com/products/pokemon-30th-celebration-tech-sticker-collection-lucario": {
    "available": false,
    "domain": "untradablestore.com",
@@ -2655,22 +2663,6 @@
    "store": "VenturaCardGames",
    "title": "Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Exeggutor",
    "url": "https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en-exeggutor"
-  },
-  "https://www.mysticmirage.shop/30th-celebration/": {
-   "available": null,
-   "domain": "mysticmirage.shop",
-   "price": null,
-   "store": "MysticMirage",
-   "title": "30th Celebration",
-   "url": "https://www.mysticmirage.shop/30th-celebration/"
-  },
-  "https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-etb-booster-bundle/": {
-   "available": false,
-   "domain": "mysticmirage.shop",
-   "price": null,
-   "store": "MysticMirage",
-   "title": "Pokémon 30th Celebration Bundle (ETB + Booster Bundle)",
-   "url": "https://www.mysticmirage.shop/pokemon-30th-celebration-bundle-etb-booster-bundle/"
   },
   "https://www.ohlicards.pt/produto/pokemon-30th-celebration-booster-bundle/": {
    "available": false,
@@ -2729,7 +2721,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-23 03:33 UTC",
+ "last_run": "2026-12-23 10:53 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
