@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-23 22:17 UTC
+# Estado do monitor — 2026-12-24 02:47 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@
 | [LotusValley](https://lotusvalley.pt) | woo | 0 | 0 |  |
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
-| [MasterPacks](https://masterpacks.pt) | error | 0 | 0 |  |
+| [MasterPacks](https://masterpacks.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [MercadiaGames](https://mercadiagames.pt) | woo | 18 | 18 |  |
 | [Miniversos](https://miniversos.pt) | shopify | 0 | 0 |  |
 | [MyPopMania](https://mypopmania.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
@@ -56,13 +56,13 @@
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
 | [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
-| [TemplarsArena](https://templarsarena.com) | shopify | 12 | 9 |  |
+| [TemplarsArena](https://templarsarena.com) | shopify | 9 | 6 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='thekantomarket.com', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&re |
-| [Totobayshop](https://totobayshop.com) | shopify | 10 | 3 |  |
+| [Totobayshop](https://totobayshop.com) | shopify | 0 | 0 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
-| [UntradableStore](https://untradablestore.com) | shopify | 10 | 1 |  |
-| [VenturaCardGames](https://venturacardgames.com) | shopify | 5 | 5 |  |
+| [UntradableStore](https://untradablestore.com) | shopify | 0 | 0 |  |
+| [VenturaCardGames](https://venturacardgames.com) | shopify | 0 | 0 |  |
 | [VersusGameCenter](https://versusgamecenter.pt) | shopify | 0 | 0 |  |
 | [WeatherlightGames](https://weatherlightgames.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [ZukaCards](https://zukacards.com) | shopify | 0 | 0 |  |
@@ -217,21 +217,9 @@
 - **TCGFamily** — [Pokémon 30th Celebration: Mini Tins](https://tcg-family.com/products/pokemon-30th-celebration-mini-tins) — 23.00€
 - **TCGFamily** — [Pokémon TCG 30th Anniversary Celebration Coin Set CHINESE Ver.](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-coin-set-chinese-ver) — 21.00€
 - **TCGFamily** — [Pokémon TCG – 30th Anniversary Dream Painting Pikachu Figure Set Blind Box (Simplified Chinese)](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese) — 32.00€
-- **TemplarsArena** — [30th Celebration 2-Pack Blister Eevee](https://templarsarena.com/products/30th-celebration-2-pack-blister-eevee) — 30.00€
 - **TemplarsArena** — [30th Celebration Booster Bundle - English](https://templarsarena.com/products/30th-celebration-booster-bundle) — 69.90€
 - **TemplarsArena** — [30th Celebration Elite Trainer Box](https://templarsarena.com/products/30th-celebration-elite-trainer-box) — 140.00€
 - **TemplarsArena** — [30th Celebration Poster Collection](https://templarsarena.com/products/30th-celebration-poster-collection) — 40.00€
 - **TemplarsArena** — [30th Celebration: Greninja ex Box](https://templarsarena.com/products/30th-celebration-greninja-ex-box) — 39.90€
-- **TemplarsArena** — [Pokémon TCG: 30th Celebration Ultra-Premium Collection—Night (Umbreon)](https://templarsarena.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon) — 499.90€
-- **TemplarsArena** — [Pokémon: 30th Celebration Ditto Premium Collection (English)](https://templarsarena.com/products/pokemon-30th-ditto-premium-collection-english) — 89.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration Espeon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck) — 29.90€
 - **TemplarsArena** — [Pokémon: 30th Celebration Umbreon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-umbreon-ex-deck) — 29.90€
-- **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
-- **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
-- **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
-- **UntradableStore** — [Pokémon 30th Celebration - Greninja ex Tin](https://untradablestore.com/products/pokemon-30th-celebration-greninja-ex-tin) — 40.00€
-- **VenturaCardGames** — [Pokémon TCG 30th Celebration Elite Trainer Box English](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box-english) — 149.90€
-- **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Exeggutor](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en-exeggutor) — 29.90€
-- **VenturaCardGames** — [Pokémon TCG 30th Celebration Tech Sticker Collection (EN) - Lucario](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-tech-sticker-collection-en) — 29.90€
-- **VenturaCardGames** — [Pokémon TCG: 30th Celebration Ditto Premium Collection (EN)](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-en) — 89.90€
-- **VenturaCardGames** — [Pokémon TCG: 30th Celebration Figure Collection – Mew (EN)](https://venturacardgames.com/products/pokemon-tcg-30th-celebration-figure-collection-mew-en) — 59.90€
