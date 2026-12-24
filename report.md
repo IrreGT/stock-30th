@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-24 09:31 UTC
+# Estado do monitor — 2026-12-24 16:51 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
-| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 41 |  |
+| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 0 | 0 | ReadTimeout: HTTPSConnectionPool(host='pokeboxstore.pt', port=443): Read timed out. (read timeout=20) |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 11 | 10 |  |
