@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-26 14:45 UTC
+# Estado do monitor — 2026-12-26 19:08 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -6,7 +6,7 @@
 | [AJogar](https://ajogar.com) | shopify | 13 | 2 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
-| [Biridama](https://biridama.pt) | shopify | 13 | 10 |  |
+| [Biridama](https://biridama.pt) | shopify | 12 | 9 |  |
 | [Brokards](https://brokards.com) | shopify | 12 | 2 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -20,7 +20,7 @@
 | [Drawstep](https://drawstep.com) | shopify | 4 | 2 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
-| [Gatorcards](https://gatorcards.pt) | shopify | 10 | 2 |  |
+| [Gatorcards](https://gatorcards.pt) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='gatorcards.pt', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&resourc |
 | [Geekhaven](https://geekhaven.pt) | shopify | 11 | 1 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
@@ -28,8 +28,8 @@
 | [IberianCard](https://iberiancard.com) | shopify | 6 | 3 |  |
 | [Kaissa](https://kaissa.gr) | html:/?s={q}&post_type=product | 1 | 0 |  |
 | [LojaDosPops](https://lojadospops.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
-| [LootLab](https://lootlab.pt) | html:/search?q={q} | 10 | 5 |  |
-| [LostForgeStore](https://lostforgestore.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
+| [LootLab](https://lootlab.pt) | html:/search?q={q} | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='lootlab.pt', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by NameResolutionError("HTTPSConnection(host='lootlab.pt', port=443): F |
+| [LostForgeStore](https://lostforgestore.pt) | error | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='lostforgestore.pt', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by NameResolutionError("HTTPSConnection(host='lostforgestore.pt' |
 | [LotusValley](https://lotusvalley.pt) | woo | 0 | 0 |  |
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
@@ -40,7 +40,7 @@
 | [MysticMirage](https://mysticmirage.shop) | html:/search?q={q} | 0 | 0 |  |
 | [OhliCards](https://ohlicards.pt) | woo | 7 | 2 |  |
 | [OPortoGG](https://oportogg.com) | shopify | 7 | 2 |  |
-| [Packpoint](https://packpoint.pt) | shopify | 0 | 0 |  |
+| [Packpoint](https://packpoint.pt) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='packpoint.pt', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&resource |
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 8 | 0 |  |
@@ -51,11 +51,11 @@
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
 | [RorizLair](https://rorizlair.com) | html:/search?q={q} | 0 | 0 |  |
 | [Rota151](https://rota151.pt) | woo | 0 | 0 |  |
-| [SenhorGato](https://lojasenhorgato.pt) | shopify | 10 | 6 |  |
+| [SenhorGato](https://lojasenhorgato.pt) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='lojasenhorgato.pt', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&res |
 | [Shop4Nerds](https://shop4nerds.pt) | error | 0 | 0 |  |
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
-| [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
+| [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='www.tcghaven.pt', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by NameResolutionError("HTTPSConnection(host='www.tcghaven.pt', po |
 | [TemplarsArena](https://templarsarena.com) | shopify | 12 | 8 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='thekantomarket.com', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&re |
 | [Totobayshop](https://totobayshop.com) | shopify | 9 | 3 |  |
@@ -75,7 +75,6 @@
 - **AnixWays** — [30th Celebration: Espeon EX Battle Deck](https://anixways.com/product/30th-celebration-espeon-ex-battle-deck/) — 40.00€
 - **AnixWays** — [30th Celebration: Mew Figure Collection](https://anixways.com/product/30th-celebration-mew-figure-collection/) — 90.00€
 - **AnixWays** — [30th Celebration: Mewtwo Figure Collection](https://anixways.com/product/30th-celebration-mewtwo-figure-collection/) — 90.00€
-- **Biridama** — [30th Anniversary Celebration S-Chinese: Original Partner Card Set Vol.1](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-1) — 15.50€
 - **Biridama** — [30th Anniversary Celebration Simplified Chinese: Original Partner Card Set Vol.2](https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-2) — 14.00€
 - **Biridama** — [30th Celebration Booster](https://biridama.pt/products/30th-celebration-booster-s-chinese) — 5.50€
 - **Biridama** — [30th Celebration Booster Box S-Chinese](https://biridama.pt/products/30th-celebration-booster-box-s-chinese) — 111.00€

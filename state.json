@@ -328,14 +328,6 @@
    "title": "30th Celebration Booster Bundle",
    "url": "https://biridama.pt/products/30-celebration-booster-bundle"
   },
-  "https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-1": {
-   "available": true,
-   "domain": "biridama.pt",
-   "price": "15.50",
-   "store": "Biridama",
-   "title": "30th Anniversary Celebration S-Chinese: Original Partner Card Set Vol.1",
-   "url": "https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-1"
-  },
   "https://biridama.pt/products/30th-anniversary-celebration-s-chinese-original-partner-card-set-vol-2": {
    "available": true,
    "domain": "biridama.pt",
@@ -2305,7 +2297,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-26 14:45 UTC",
+ "last_run": "2026-12-26 19:08 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
