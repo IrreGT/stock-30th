@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-27 15:40 UTC
+# Estado do monitor — 2026-12-27 20:10 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -6,7 +6,7 @@
 | [AJogar](https://ajogar.com) | shopify | 13 | 2 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
-| [Biridama](https://biridama.pt) | shopify | 12 | 9 |  |
+| [Biridama](https://biridama.pt) | shopify | 12 | 10 |  |
 | [Brokards](https://brokards.com) | shopify | 12 | 2 |  |
 | [Byulverse](https://byulverse.eu) | html:/search?q={q} | 0 | 0 |  |
 | [CardFever](https://cardfever.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
@@ -80,6 +80,7 @@
 - **Biridama** — [30th Celebration Booster Box S-Chinese](https://biridama.pt/products/30th-celebration-booster-box-s-chinese) — 111.00€
 - **Biridama** — [30th Celebration Booster Bundle](https://biridama.pt/products/30-celebration-booster-bundle) — 64.90€
 - **Biridama** — [30th Celebration Card Showcase Set](https://biridama.pt/products/30th-celebration-greninja-ex-card-showcase-set-s-chinese) — 39.50€
+- **Biridama** — [30th Celebration Espeon ex and Umbreon ex Premium Deck Set](https://biridama.pt/products/30th-celebration-espeon-ex-and-umbreon-ex-premium-deck-set) — 107.49€
 - **Biridama** — [30th Celebration JP Booster Box](https://biridama.pt/products/30th-celebration-jp-booster-box) — 160.00€
 - **Biridama** — [30th Celebration Poster Collection](https://biridama.pt/products/celebration-poster-collection) — 34.90€
 - **Biridama** — [30th Celebration: Greninja ex Box](https://biridama.pt/products/greninja-ex-box-30th-celebration) — 45.00€

@@ -353,7 +353,7 @@
    "url": "https://biridama.pt/products/30th-celebration-booster-s-chinese"
   },
   "https://biridama.pt/products/30th-celebration-espeon-ex-and-umbreon-ex-premium-deck-set": {
-   "available": false,
+   "available": true,
    "domain": "biridama.pt",
    "price": "107.49",
    "store": "Biridama",
@@ -2073,7 +2073,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-27 15:40 UTC",
+ "last_run": "2026-12-27 20:10 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
