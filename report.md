@@ -1,4 +1,4 @@
-# Estado do monitor — 2026-12-28 00:00 UTC
+# Estado do monitor — 2026-12-28 06:10 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -51,10 +51,10 @@
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
 | [RorizLair](https://rorizlair.com) | html:/search?q={q} | 0 | 0 |  |
 | [Rota151](https://rota151.pt) | woo | 0 | 0 |  |
-| [SenhorGato](https://lojasenhorgato.pt) | shopify | 0 | 0 |  |
+| [SenhorGato](https://lojasenhorgato.pt) | shopify | 9 | 6 |  |
 | [Shop4Nerds](https://shop4nerds.pt) | error | 0 | 0 |  |
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
-| [TCGFamily](https://tcg-family.com) | shopify | 0 | 0 |  |
+| [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
 | [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
 | [TemplarsArena](https://templarsarena.com) | shopify | 0 | 0 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='thekantomarket.com', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&re |
@@ -202,3 +202,13 @@
 - **Psydeck** — [30th Celebration Umbreon ex Battle Deck](https://psydeck.com/products/30th-celebration-umbreon-ex-battle-deck) — 34.90€
 - **Psydeck** — [30th Celebration ex Tin Greninja ex](https://psydeck.com/products/30th-celebration-ex-tin-greninja-ex) — 49.80€
 - **Psydeck** — [30th Celebration ex Tin Sylveon ex](https://psydeck.com/products/30th-celebration-ex-tin-sylveon-ex) — 49.80€
+- **SenhorGato** — [Pokémon TCG - 30th Anniversary Ditto Premium Collection - Inglês](https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-ditto-premium-collection) — 90.00€
+- **SenhorGato** — [Pokémon TCG - 30th Anniversary Mew Figure Collection - Inglês](https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-mew-figure-collection-ingles) — 65.00€
+- **SenhorGato** — [Pokémon TCG - 30th Anniversary Mewtwo Figure Collection - Inglês](https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-mewtwo-figure-collection-ingles) — 65.00€
+- **SenhorGato** — [Pokémon TCG - 30th Anniversary Poster Collection - Inglês](https://lojasenhorgato.pt/products/pokemon-tcg-30th-anniversary-mewtwo-figure-collection-ingles-1) — 35.00€
+- **SenhorGato** — [TCG Pokémon - 30th Anniversary First Partner Series 2 - Chinese](https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-2-chinese) — 15.00€
+- **SenhorGato** — [TCG Pokémon - 30th Anniversary First Partner Series 3 - Chinese](https://lojasenhorgato.pt/products/tcg-pokemon-30th-anniversary-first-partner-series-3-chinese) — 15.00€
+- **TCGFamily** — [30th Celebration - Battle Deck](https://tcg-family.com/products/30th-celebration-battle-deck) — 48.00€
+- **TCGFamily** — [Pokémon 30th Celebration: Mini Tins](https://tcg-family.com/products/pokemon-30th-celebration-mini-tins) — 23.00€
+- **TCGFamily** — [Pokémon TCG 30th Anniversary Celebration Coin Set CHINESE Ver.](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-coin-set-chinese-ver) — 21.00€
+- **TCGFamily** — [Pokémon TCG – 30th Anniversary Dream Painting Pikachu Figure Set Blind Box (Simplified Chinese)](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese) — 32.00€
