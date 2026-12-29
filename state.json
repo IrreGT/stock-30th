@@ -11,7 +11,7 @@
   "https://ajogar.com/products/pkm-30-battleumbreon": {
    "available": true,
    "domain": "ajogar.com",
-   "price": "29.99",
+   "price": "30.99",
    "store": "AJogar",
    "title": "Pokemon 30th Celebration Battle Deck - Umbreon ex, English Edition",
    "url": "https://ajogar.com/products/pkm-30-battleumbreon"
@@ -40,14 +40,6 @@
    "title": "Pokemon 30th Celebration Elite Trainer Box, English Edition",
    "url": "https://ajogar.com/products/pkm-30-etb"
   },
-  "https://ajogar.com/products/pkm-30-exboxgreninja": {
-   "available": false,
-   "domain": "ajogar.com",
-   "price": "32.99",
-   "store": "AJogar",
-   "title": "Pokemon 30th Celebration Ex Box - Greninja, English Edition",
-   "url": "https://ajogar.com/products/pkm-30-exboxgreninja"
-  },
   "https://ajogar.com/products/pkm-30-extinsylveon": {
    "available": false,
    "domain": "ajogar.com",
@@ -59,23 +51,15 @@
   "https://ajogar.com/products/pkm-30-figuremewtwo": {
    "available": true,
    "domain": "ajogar.com",
-   "price": "54.99",
+   "price": "57.49",
    "store": "AJogar",
    "title": "Pokemon 30th Celebration Figure Collection - Mewtwo, English Edition",
    "url": "https://ajogar.com/products/pkm-30-figuremewtwo"
   },
-  "https://ajogar.com/products/pkm-30-mini1": {
-   "available": false,
-   "domain": "ajogar.com",
-   "price": "19.99",
-   "store": "AJogar",
-   "title": "Pokemon 30th Celebration Mini Tin - Espeon & Meowth, English Edition",
-   "url": "https://ajogar.com/products/pkm-30-mini1"
-  },
   "https://ajogar.com/products/pkm-30-poster": {
    "available": false,
    "domain": "ajogar.com",
-   "price": "33.99",
+   "price": "34.49",
    "store": "AJogar",
    "title": "Pokemon 30th Celebration Poster Collection, English Edition",
    "url": "https://ajogar.com/products/pkm-30-poster"
@@ -456,14 +440,6 @@
    "title": "PKM 30th Celebration: Ultra-Premium Collection - NIGHT EN",
    "url": "https://diver.pt/pt/pkm-special-editions/106268-pkm-30th-celebration-ultra-premium-collection-night-en.html"
   },
-  "https://diver.pt/pt/pkm-special-editions/106277-pkm-30th-celebration-ditto-premium-collection-en.html": {
-   "available": true,
-   "domain": "diver.pt",
-   "price": "109,99 €",
-   "store": "Diver",
-   "title": "PKM 30th Celebration: Ditto Premium Collection EN",
-   "url": "https://diver.pt/pt/pkm-special-editions/106277-pkm-30th-celebration-ditto-premium-collection-en.html"
-  },
   "https://diver.pt/pt/pkm-special-editions/106278-pkm-30th-celebration-mewtwo-figure-collection-en.html": {
    "available": true,
    "domain": "diver.pt",
@@ -591,14 +567,6 @@
    "store": "Gatorcards",
    "title": "30th Celebration Ditto Premium Collection",
    "url": "https://gatorcards.pt/products/30th-celebration-ditto-premium-collection"
-  },
-  "https://gatorcards.pt/products/30th-celebration-etb": {
-   "available": false,
-   "domain": "gatorcards.pt",
-   "price": "90.00",
-   "store": "Gatorcards",
-   "title": "30th Celebration ETB",
-   "url": "https://gatorcards.pt/products/30th-celebration-etb"
   },
   "https://gatorcards.pt/products/30th-celebration-ex-box-greninja": {
    "available": false,
@@ -1864,6 +1832,14 @@
    "title": "30th Celebration Booster Bundle",
    "url": "https://psydeck.com/products/30th-celebration-booster-bundle"
   },
+  "https://psydeck.com/products/30th-celebration-ditto-premium-collection": {
+   "available": true,
+   "domain": "psydeck.com",
+   "price": "84.90",
+   "store": "Psydeck",
+   "title": "30th Celebration Ditto Premium Collection",
+   "url": "https://psydeck.com/products/30th-celebration-ditto-premium-collection"
+  },
   "https://psydeck.com/products/30th-celebration-elite-trainer-box": {
    "available": true,
    "domain": "psydeck.com",
@@ -1887,14 +1863,6 @@
    "store": "Psydeck",
    "title": "30th Celebration ex Tin Sylveon ex",
    "url": "https://psydeck.com/products/30th-celebration-ex-tin-sylveon-ex"
-  },
-  "https://psydeck.com/products/30th-celebration-mew-figure-collection": {
-   "available": true,
-   "domain": "psydeck.com",
-   "price": "65.90",
-   "store": "Psydeck",
-   "title": "30th Celebration Mew Figure Collection",
-   "url": "https://psydeck.com/products/30th-celebration-mew-figure-collection"
   },
   "https://psydeck.com/products/30th-celebration-mewtwo-figure-collection-copy": {
    "available": true,
@@ -1929,7 +1897,7 @@
    "url": "https://psydeck.com/products/30th-celebration-ultra-premium-collection-day"
   },
   "https://psydeck.com/products/30th-celebration-ultra-premium-collection-night": {
-   "available": true,
+   "available": false,
    "domain": "psydeck.com",
    "price": "395.00",
    "store": "Psydeck",
@@ -2143,14 +2111,6 @@
    "store": "TemplarsArena",
    "title": "Pokémon: 30th Celebration Umbreon Ex Deck",
    "url": "https://templarsarena.com/products/pokemon-30th-celebration-umbreon-ex-deck"
-  },
-  "https://templarsarena.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon": {
-   "available": true,
-   "domain": "templarsarena.com",
-   "price": "499.90",
-   "store": "TemplarsArena",
-   "title": "Pokémon TCG: 30th Celebration Ultra-Premium Collection—Night (Umbreon)",
-   "url": "https://templarsarena.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon"
   },
   "https://totobayshop.com/products/30th-celebration-ditto-premium-collection": {
    "available": true,
@@ -2513,7 +2473,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-29 07:57 UTC",
+ "last_run": "2026-12-29 16:22 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",
