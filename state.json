@@ -56,6 +56,14 @@
    "title": "Pokemon 30th Celebration Figure Collection - Mewtwo, English Edition",
    "url": "https://ajogar.com/products/pkm-30-figuremewtwo"
   },
+  "https://ajogar.com/products/pkm-30-mini1": {
+   "available": false,
+   "domain": "ajogar.com",
+   "price": "19.99",
+   "store": "AJogar",
+   "title": "Pokemon 30th Celebration Mini Tin - Espeon & Meowth, English Edition",
+   "url": "https://ajogar.com/products/pkm-30-mini1"
+  },
   "https://ajogar.com/products/pkm-30-poster": {
    "available": false,
    "domain": "ajogar.com",
@@ -624,6 +632,14 @@
    "title": "30th Celebration Sylveon Ex Tin",
    "url": "https://gatorcards.pt/products/30th-celebration-sylveon-ex-tin"
   },
+  "https://gatorcards.pt/products/30th-celebration-tech-sticker-collection-exeggutor": {
+   "available": true,
+   "domain": "gatorcards.pt",
+   "price": "25.00",
+   "store": "Gatorcards",
+   "title": "30th Celebration Tech Sticker Collection Exeggutor",
+   "url": "https://gatorcards.pt/products/30th-celebration-tech-sticker-collection-exeggutor"
+  },
   "https://gglounge.pt/product/pokemon-30th-celebration-espeon-ex-battle-deck-en/": {
    "available": true,
    "domain": "gglounge.pt",
@@ -871,6 +887,142 @@
    "store": "LootLab",
    "title": "PROMOÇÃO Pokémon 30th Celebration Poster Collection",
    "url": "https://lootlab.pt/p/pokemon-30th-celebration-poster-collection"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "29.90",
+   "store": "LotusValley",
+   "title": "30th Celebration Alolan Exeggutor Tech Sticker Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-booster-bundle/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "64.90",
+   "store": "LotusValley",
+   "title": "30th Celebration Booster Bundle",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-booster-bundle/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-booster/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "12.00",
+   "store": "LotusValley",
+   "title": "30th Celebration Booster",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-booster/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-ditto-premium-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "74.90",
+   "store": "LotusValley",
+   "title": "30th Celebration Ditto Premium Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-ditto-premium-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-eevee-2-pack-blister/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "22.50",
+   "store": "LotusValley",
+   "title": "30th Celebration Eevee 2-Pack Blister",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-eevee-2-pack-blister/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-espeon-ex-battle-deck/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "29.90",
+   "store": "LotusValley",
+   "title": "30th Celebration: Espeon ex Battle Deck",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-espeon-ex-battle-deck/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-espeon-ex-ultra-premium-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "400.00",
+   "store": "LotusValley",
+   "title": "30th Celebration: Espeon ex Ultra-Premium Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-espeon-ex-ultra-premium-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-greninja-ex-box/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "45.00",
+   "store": "LotusValley",
+   "title": "30th Celebration Greninja ex Box",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-greninja-ex-box/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-lucario-tech-sticker-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "29.90",
+   "store": "LotusValley",
+   "title": "30th Celebration Lucario Tech Sticker Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-lucario-tech-sticker-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-mew-figure-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "55.00",
+   "store": "LotusValley",
+   "title": "30th Celebration Mew Figure Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-mew-figure-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-mewtwo-figure-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "55.00",
+   "store": "LotusValley",
+   "title": "30th Celebration Mewtwo Figure Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-mewtwo-figure-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-mini-tin-arte-aleatoria/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "17.49",
+   "store": "LotusValley",
+   "title": "30th Celebration Mini Tin (Arte Aleatória)",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-mini-tin-arte-aleatoria/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-poster-collection/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "34.90",
+   "store": "LotusValley",
+   "title": "30th Celebration Poster Collection",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-poster-collection/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-sylveon-ex-box/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "45.00",
+   "store": "LotusValley",
+   "title": "30th Celebration: Sylveon ex Box",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-sylveon-ex-box/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration-umbreon-ex-battle-deck/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "29.90",
+   "store": "LotusValley",
+   "title": "30th Celebration:  Umbreon ex Battle Deck",
+   "url": "https://lotusvalley.pt/produto/30th-celebration-umbreon-ex-battle-deck/"
+  },
+  "https://lotusvalley.pt/produto/30th-celebration/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "109.90",
+   "store": "LotusValley",
+   "title": "30th Celebration Elite Trainer Box",
+   "url": "https://lotusvalley.pt/produto/30th-celebration/"
+  },
+  "https://lotusvalley.pt/produto/peluche-pokemon-30th-anniversary-pikachu-20-cm/": {
+   "available": true,
+   "domain": "lotusvalley.pt",
+   "price": "18.70",
+   "store": "LotusValley",
+   "title": "Peluche Pokémon 30th Anniversary Pikachu 20 cm",
+   "url": "https://lotusvalley.pt/produto/peluche-pokemon-30th-anniversary-pikachu-20-cm/"
   },
   "https://manatcg.com/products/pokemon-tcg-30th-celebration-2-pack-blister-eevee": {
    "available": false,
@@ -1575,14 +1727,6 @@
    "store": "PokeboxStore",
    "title": "30th Celebration Card Set - (Conjunto 27 Cartas) (Japonês)",
    "url": "https://pokeboxstore.pt/produto/conjunto-de-cartas-30th-celebration-card-set-japones/"
-  },
-  "https://pokeboxstore.pt/produto/etb-30th-anniversary/": {
-   "available": true,
-   "domain": "pokeboxstore.pt",
-   "price": null,
-   "store": "PokeboxStore",
-   "title": "ETB - 30th Anniversary",
-   "url": "https://pokeboxstore.pt/produto/etb-30th-anniversary/"
   },
   "https://pokeboxstore.pt/produto/funism-30th-anniversary-blind-box/": {
    "available": true,
@@ -2473,7 +2617,7 @@
    "url": "https://www.ohlicards.pt/produto/pokemon-30th-celebration-poster-collection/"
   }
  },
- "last_run": "2026-12-30 10:25 UTC",
+ "last_run": "2026-12-30 17:53 UTC",
  "methods": {
   "adcardcollectibles.com": "shopify",
   "ajogar.com": "shopify",

@@ -1,9 +1,9 @@
-# Estado do monitor — 2026-12-30 10:25 UTC
+# Estado do monitor — 2026-12-30 17:53 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
 | [ADCardCollectibles](https://adcardcollectibles.com) | shopify | 0 | 0 |  |
-| [AJogar](https://ajogar.com) | shopify | 11 | 3 |  |
+| [AJogar](https://ajogar.com) | shopify | 12 | 3 |  |
 | [AnixWays](https://anixways.com) | woo | 27 | 4 |  |
 | [Arkay](https://arkay.pt) | html:/search?q={q} | 0 | 0 |  |
 | [Biridama](https://biridama.pt) | shopify | 12 | 8 |  |
@@ -20,7 +20,7 @@
 | [Drawstep](https://drawstep.com) | shopify | 4 | 1 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
-| [Gatorcards](https://gatorcards.pt) | shopify | 9 | 2 |  |
+| [Gatorcards](https://gatorcards.pt) | shopify | 10 | 3 |  |
 | [Geekhaven](https://geekhaven.pt) | shopify | 0 | 0 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
@@ -30,7 +30,7 @@
 | [LojaDosPops](https://lojadospops.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [LootLab](https://lootlab.pt) | html:/search?q={q} | 10 | 5 |  |
 | [LostForgeStore](https://lostforgestore.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
-| [LotusValley](https://lotusvalley.pt) | woo | 0 | 0 |  |
+| [LotusValley](https://lotusvalley.pt) | woo | 17 | 17 |  |
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
 | [MasterPacks](https://masterpacks.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
@@ -44,7 +44,7 @@
 | [PandaCollecting](https://pandacollecting.com) | html:/?s={q}&post_type=product | 14 | 5 |  |
 | [Papelinho](https://papelinho.pt) | presta | 2 | 1 |  |
 | [PlayerSpot](https://playerspot.pt) | html:/search?q={q} | 10 | 0 |  |
-| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 44 | 40 |  |
+| [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 43 | 39 |  |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
 | [Psydeck](https://psydeck.com) | shopify | 11 | 10 |  |
@@ -101,6 +101,7 @@
 - **Drawstep** — [PKM - 30th Celebration Mini Tin (Arte Aleatória)](https://drawstep.com/products/pkm-30th-celebration-mini-tin-arte-aleatoria) — 20.00€
 - **Gatorcards** — [30th Celebration Booster Bundle](https://gatorcards.pt/products/30th-celebration-booster-bundle) — 66.60€
 - **Gatorcards** — [30th Celebration Mewtwo Figure Collection](https://gatorcards.pt/products/30th-celebration-mewtwo-figure-collection) — 54.00€
+- **Gatorcards** — [30th Celebration Tech Sticker Collection Exeggutor](https://gatorcards.pt/products/30th-celebration-tech-sticker-collection-exeggutor) — 25.00€
 - **GgLounge** — [Pokémon 30th Celebration Espeon ex Battle Deck – EN](https://gglounge.pt/product/pokemon-30th-celebration-espeon-ex-battle-deck-en/) — 32.49€
 - **God of Cards** — [Pokemon 30th Anniversary Celebration Partner Card Set Display Vol. 1 (8 Boxen) S-Chinesisch](https://godofcards.com/products/pokemon-30th-anniversary-celebration-partner-card-set-display-vol-1-8-boxen-s-chinesisch) — 114.95€
 - **God of Cards** — [Pokemon 30th Anniversary Celebration Partner Card Set Vol. 1 S-Chinesisch](https://godofcards.com/products/pokemon-30th-anniversary-celebration-partner-card-set-vol-1-s-chinesisch) — 13.95€
@@ -112,6 +113,23 @@
 - **LootLab** — [Pokémon 30th Celebration: Ditto Premium Collection](https://lootlab.pt/p/pokemon-30th-celebration-ditto-premium-collection)
 - **LootLab** — [Pokémon 30th Celebration: Mew Figure Collection](https://lootlab.pt/p/pokemon-30th-celebration-mew-figure-collection)
 - **LootLab** — [Pokémon 30th Celebration: Mewtwo Figure Collection](https://lootlab.pt/p/pokemon-30th-celebration-mewtwo-figure-collection)
+- **LotusValley** — [30th Celebration Alolan Exeggutor Tech Sticker Collection](https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/) — 29.90€
+- **LotusValley** — [30th Celebration Booster](https://lotusvalley.pt/produto/30th-celebration-booster/) — 12.00€
+- **LotusValley** — [30th Celebration Booster Bundle](https://lotusvalley.pt/produto/30th-celebration-booster-bundle/) — 64.90€
+- **LotusValley** — [30th Celebration Ditto Premium Collection](https://lotusvalley.pt/produto/30th-celebration-ditto-premium-collection/) — 74.90€
+- **LotusValley** — [30th Celebration Eevee 2-Pack Blister](https://lotusvalley.pt/produto/30th-celebration-eevee-2-pack-blister/) — 22.50€
+- **LotusValley** — [30th Celebration Elite Trainer Box](https://lotusvalley.pt/produto/30th-celebration/) — 109.90€
+- **LotusValley** — [30th Celebration Greninja ex Box](https://lotusvalley.pt/produto/30th-celebration-greninja-ex-box/) — 45.00€
+- **LotusValley** — [30th Celebration Lucario Tech Sticker Collection](https://lotusvalley.pt/produto/30th-celebration-lucario-tech-sticker-collection/) — 29.90€
+- **LotusValley** — [30th Celebration Mew Figure Collection](https://lotusvalley.pt/produto/30th-celebration-mew-figure-collection/) — 55.00€
+- **LotusValley** — [30th Celebration Mewtwo Figure Collection](https://lotusvalley.pt/produto/30th-celebration-mewtwo-figure-collection/) — 55.00€
+- **LotusValley** — [30th Celebration Mini Tin (Arte Aleatória)](https://lotusvalley.pt/produto/30th-celebration-mini-tin-arte-aleatoria/) — 17.49€
+- **LotusValley** — [30th Celebration Poster Collection](https://lotusvalley.pt/produto/30th-celebration-poster-collection/) — 34.90€
+- **LotusValley** — [30th Celebration:  Umbreon ex Battle Deck](https://lotusvalley.pt/produto/30th-celebration-umbreon-ex-battle-deck/) — 29.90€
+- **LotusValley** — [30th Celebration: Espeon ex Battle Deck](https://lotusvalley.pt/produto/30th-celebration-espeon-ex-battle-deck/) — 29.90€
+- **LotusValley** — [30th Celebration: Espeon ex Ultra-Premium Collection](https://lotusvalley.pt/produto/30th-celebration-espeon-ex-ultra-premium-collection/) — 400.00€
+- **LotusValley** — [30th Celebration: Sylveon ex Box](https://lotusvalley.pt/produto/30th-celebration-sylveon-ex-box/) — 45.00€
+- **LotusValley** — [Peluche Pokémon 30th Anniversary Pikachu 20 cm](https://lotusvalley.pt/produto/peluche-pokemon-30th-anniversary-pikachu-20-cm/) — 18.70€
 - **ManaTCG** — [Pokémon TCG: 30th Celebration Ditto Premium Collection](https://manatcg.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection) — 89.99€
 - **ManaTCG** — [Pokémon TCG: 30th Celebration Mew Figure Collection](https://manatcg.com/products/pokemon-tcg-30th-celebration-mew-figure-collection) — 69.99€
 - **ManaTCG** — [Pokémon TCG: 30th Celebration Mewtwo Figure Collection](https://manatcg.com/products/pokemon-tcg-30th-celebration-mewtwo-figure-collection) — 69.99€
@@ -164,7 +182,6 @@
 - **PokeboxStore** — [Booster Pack - 30th Anniversary Celebration (Chinês)](https://pokeboxstore.pt/produto/booster-pack-30th-anniversary-celebration-chines/)
 - **PokeboxStore** — [Charizard - 30th Celebration - Collectible Figure (Chinês)](https://pokeboxstore.pt/produto/charizard-30th-celebration-collectible-figure-chines/)
 - **PokeboxStore** — [Chimchar - Bandai Figures 30th Anniversary Series 3](https://pokeboxstore.pt/produto/chimchar-bandai-figures-30th-anniversary-series-3/)
-- **PokeboxStore** — [ETB - 30th Anniversary](https://pokeboxstore.pt/produto/etb-30th-anniversary/)
 - **PokeboxStore** — [Funism 30th Anniversary - Figura Blind Box](https://pokeboxstore.pt/produto/funism-30th-anniversary-blind-box/)
 - **PokeboxStore** — [Gengar Glitter Battle Figura - 30th Anniversary (7,50 cm)](https://pokeboxstore.pt/produto/gengar-glitter-battle-figure-30th-anniversary-750-cm/)
 - **PokeboxStore** — [Litten - Bandai Figures 30th Anniversary Series 3](https://pokeboxstore.pt/produto/litten-bandai-figures-30th-anniversary-series-3/)
