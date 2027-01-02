@@ -1,4 +1,4 @@
-# Estado do monitor — 2027-01-02 09:39 UTC
+# Estado do monitor — 2027-01-02 16:36 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [Drawstep](https://drawstep.com) | shopify | 3 | 1 |  |
 | [El Corte Inglés](https://elcorteingles.pt) | error | 0 | 0 |  |
 | [Games Island](https://games-island.eu) | html:/search?q={q} | 0 | 0 |  |
-| [Gatorcards](https://gatorcards.pt) | shopify | 11 | 4 |  |
+| [Gatorcards](https://gatorcards.pt) | shopify | 10 | 3 |  |
 | [Geekhaven](https://geekhaven.pt) | shopify | 0 | 0 |  |
 | [GgLounge](https://gglounge.pt) | woo | 2 | 1 |  |
 | [GM Cards & Toys](https://gmcardsandtoys.com) | shopify | 0 | 0 |  |
@@ -47,7 +47,7 @@
 | [PokeboxStore](https://pokeboxstore.pt) | html:/?s={q}&post_type=product | 43 | 39 |  |
 | [Pokelotas](https://pokelotas.com) | shopify | 11 | 3 |  |
 | [PressStart](https://pressstart.pt) | html:/search?q={q} | 0 | 0 | TypeError: can only concatenate str (not "NoneType") to str |
-| [Psydeck](https://psydeck.com) | shopify | 11 | 7 |  |
+| [Psydeck](https://psydeck.com) | shopify | 10 | 10 |  |
 | [PTMerch](https://ptmerch.com) | presta | 0 | 0 |  |
 | [RorizLair](https://rorizlair.com) | html:/search?q={q} | 0 | 0 |  |
 | [Rota151](https://rota151.pt) | woo | 0 | 0 |  |
@@ -100,7 +100,6 @@
 - **Gatorcards** — [30th Celebration Booster Bundle](https://gatorcards.pt/products/30th-celebration-booster-bundle) — 66.60€
 - **Gatorcards** — [30th Celebration Mewtwo Figure Collection](https://gatorcards.pt/products/30th-celebration-mewtwo-figure-collection) — 54.00€
 - **Gatorcards** — [30th Celebration Tech Sticker Collection Exeggutor](https://gatorcards.pt/products/30th-celebration-tech-sticker-collection-exeggutor) — 25.00€
-- **Gatorcards** — [30th Celebration Tech Sticker Collection Lucario](https://gatorcards.pt/products/30th-celebration-tech-sticker-collection-lucario) — 25.00€
 - **GgLounge** — [Pokémon 30th Celebration Espeon ex Battle Deck – EN](https://gglounge.pt/product/pokemon-30th-celebration-espeon-ex-battle-deck-en/) — 32.49€
 - **God of Cards** — [Pokemon 30th Anniversary Celebration Partner Card Set Display Vol. 1 (8 Boxen) S-Chinesisch](https://godofcards.com/products/pokemon-30th-anniversary-celebration-partner-card-set-display-vol-1-8-boxen-s-chinesisch) — 114.95€
 - **God of Cards** — [Pokemon 30th Anniversary Celebration Partner Card Set Vol. 1 S-Chinesisch](https://godofcards.com/products/pokemon-30th-anniversary-celebration-partner-card-set-vol-1-s-chinesisch) — 13.95€
@@ -203,9 +202,12 @@
 - **Pokelotas** — [30th Celebration Simplified Chinese Umbreon ex Luxury Set](https://pokelotas.com/products/30th-celebration-simplified-chinese-umbreon-ex-luxury-set) — 32.99€
 - **Pokelotas** — [30th Celebration Tech Sticker Collection](https://pokelotas.com/products/30th-celebration-tech-sticker-collection) — 27.99€
 - **Psydeck** — [30th Celebration Booster Bundle](https://psydeck.com/products/30th-celebration-booster-bundle) — 69.90€
+- **Psydeck** — [30th Celebration Ditto Premium Collection](https://psydeck.com/products/30th-celebration-ditto-premium-collection) — 84.90€
+- **Psydeck** — [30th Celebration Elite Trainer Box](https://psydeck.com/products/30th-celebration-elite-trainer-box) — 114.90€
 - **Psydeck** — [30th Celebration Mewtwo Figure Collection](https://psydeck.com/products/30th-celebration-mewtwo-figure-collection-copy) — 65.90€
-- **Psydeck** — [30th Celebration Mini Tin Night](https://psydeck.com/products/30th-celebration-mini-tin-night) — 26.00€
 - **Psydeck** — [30th Celebration Poster Collection](https://psydeck.com/products/30th-celebration-poster-collection-2) — 35.00€
+- **Psydeck** — [30th Celebration Ultra-Premium Collection Day](https://psydeck.com/products/30th-celebration-ultra-premium-collection-day) — 375.00€
+- **Psydeck** — [30th Celebration Ultra-Premium Collection Night](https://psydeck.com/products/30th-celebration-ultra-premium-collection-night) — 395.00€
 - **Psydeck** — [30th Celebration Umbreon ex Battle Deck](https://psydeck.com/products/30th-celebration-umbreon-ex-battle-deck) — 34.90€
 - **Psydeck** — [30th Celebration ex Tin Greninja ex](https://psydeck.com/products/30th-celebration-ex-tin-greninja-ex) — 49.80€
 - **Psydeck** — [30th Celebration ex Tin Sylveon ex](https://psydeck.com/products/30th-celebration-ex-tin-sylveon-ex) — 49.80€
