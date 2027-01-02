@@ -1,4 +1,4 @@
-# Estado do monitor — 2027-01-01 22:06 UTC
+# Estado do monitor — 2027-01-02 02:40 UTC
 
 | Loja | Método | Produtos encontrados | Com stock | Erro |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 | [LojaDosPops](https://lojadospops.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
 | [LootLab](https://lootlab.pt) | html:/search?q={q} | 10 | 5 |  |
 | [LostForgeStore](https://lostforgestore.pt) | error | 0 | 0 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
-| [LotusValley](https://lotusvalley.pt) | woo | 17 | 17 |  |
+| [LotusValley](https://lotusvalley.pt) | woo | 16 | 16 |  |
 | [ManaTCG](https://manatcg.com) | shopify | 9 | 4 |  |
 | [ManaVault](https://manavault.pt) | shopify | 0 | 0 |  |
 | [MasterPacks](https://masterpacks.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
@@ -56,9 +56,9 @@
 | [Stickerpoint](https://stickerpoint.pt) | html:/?s={q}&post_type=product | 0 | 0 |  |
 | [TCGFamily](https://tcg-family.com) | shopify | 4 | 4 |  |
 | [TCGHaven](https://tcghaven.pt) | html:/search?q={q} | 10 | 0 |  |
-| [TemplarsArena](https://templarsarena.com) | shopify | 10 | 6 |  |
+| [TemplarsArena](https://templarsarena.com) | shopify | 0 | 0 |  |
 | [The Kanto Market](https://thekantomarket.com) | shopify | 0 | 0 | ConnectionError: HTTPSConnectionPool(host='thekantomarket.com', port=443): Max retries exceeded with url: /search/suggest.json?q=30th+celebration&resources%5Btype%5D=product&resources%5Blimit%5D=10&re |
-| [Totobayshop](https://totobayshop.com) | shopify | 9 | 3 |  |
+| [Totobayshop](https://totobayshop.com) | shopify | 0 | 0 |  |
 | [ToysRUsPT](https://toysrus.pt) | error | 0 | 0 |  |
 | [TriplaceGames](https://triplacegames.com) | html:/search?q={q} | 14 | 0 |  |
 | [UntradableStore](https://untradablestore.com) | shopify | 0 | 0 |  |
@@ -115,7 +115,6 @@
 - **LotusValley** — [30th Celebration Alolan Exeggutor Tech Sticker Collection](https://lotusvalley.pt/produto/30th-celebration-alolan-exeggutor-tech-sticker-collection/) — 29.90€
 - **LotusValley** — [30th Celebration Booster](https://lotusvalley.pt/produto/30th-celebration-booster/) — 12.00€
 - **LotusValley** — [30th Celebration Booster Bundle](https://lotusvalley.pt/produto/30th-celebration-booster-bundle/) — 65.00€
-- **LotusValley** — [30th Celebration Ditto Premium Collection](https://lotusvalley.pt/produto/30th-celebration-ditto-premium-collection/) — 75.00€
 - **LotusValley** — [30th Celebration Eevee 2-Pack Blister](https://lotusvalley.pt/produto/30th-celebration-eevee-2-pack-blister/) — 22.50€
 - **LotusValley** — [30th Celebration Elite Trainer Box](https://lotusvalley.pt/produto/30th-celebration/) — 110.00€
 - **LotusValley** — [30th Celebration Greninja ex Box](https://lotusvalley.pt/produto/30th-celebration-greninja-ex-box/) — 50.00€
@@ -221,12 +220,3 @@
 - **TCGFamily** — [Pokémon 30th Celebration: Mini Tins](https://tcg-family.com/products/pokemon-30th-celebration-mini-tins) — 23.00€
 - **TCGFamily** — [Pokémon TCG 30th Anniversary Celebration Coin Set CHINESE Ver.](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-celebration-coin-set-chinese-ver) — 21.00€
 - **TCGFamily** — [Pokémon TCG – 30th Anniversary Dream Painting Pikachu Figure Set Blind Box (Simplified Chinese)](https://tcg-family.com/products/pokemon-tcg-30th-anniversary-dream-painting-pikachu-figure-set-blind-box-simplified-chinese) — 32.00€
-- **TemplarsArena** — [30th Celebration Booster Bundle - English](https://templarsarena.com/products/30th-celebration-booster-bundle) — 69.90€
-- **TemplarsArena** — [30th Celebration Elite Trainer Box](https://templarsarena.com/products/30th-celebration-elite-trainer-box) — 140.00€
-- **TemplarsArena** — [30th Celebration Poster Collection](https://templarsarena.com/products/30th-celebration-poster-collection) — 40.00€
-- **TemplarsArena** — [30th Celebration: Greninja ex Box](https://templarsarena.com/products/30th-celebration-greninja-ex-box) — 39.90€
-- **TemplarsArena** — [Pokémon: 30th Celebration Espeon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck) — 29.90€
-- **TemplarsArena** — [Pokémon: 30th Celebration Umbreon Ex Deck](https://templarsarena.com/products/pokemon-30th-celebration-umbreon-ex-deck) — 29.90€
-- **Totobayshop** — [30th Celebration - Ditto Premium Collection](https://totobayshop.com/products/30th-celebration-ditto-premium-collection) — 83.00€
-- **Totobayshop** — [30th Celebration - Mini Tin (Day)](https://totobayshop.com/products/30th-celebration-mini-tin-copy) — 19.30€
-- **Totobayshop** — [30th Celebration - Mini Tin (Night)](https://totobayshop.com/products/30th-celebration-mini-tin-copy-1) — 19.30€
